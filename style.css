@@ -528,3 +528,17 @@ footer img { border-radius: 7px; }
 
 /* Por que o Ibex: linha reta no topo, sem arredondar */
 .tres article { border-radius: 0 !important; }
+
+/* Decoração geométrica dos cards: canto triangular */
+.produtos article, .cartoes article { position: relative; overflow: hidden; }
+.produtos article::after, .cartoes article::after {
+  content: ""; position: absolute; top: 0; right: 0;
+  border-style: solid; border-width: 0 34px 34px 0;
+  border-color: transparent var(--brand) transparent transparent;
+  opacity: .9;
+}
+.produtos article:nth-child(3)::after { border-right-color: #a3d635; }
+.cartoes article:nth-child(2)::after { border-right-color: #2bbfa5; }
+.cartoes article:nth-child(3)::after { border-right-color: #a3d635; }
+.produtos article:hover::after, .cartoes article:hover::after { border-width: 0 44px 44px 0; }
+.produtos article::after, .cartoes article::after { transition: border-width .25s ease; }
