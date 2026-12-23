@@ -638,3 +638,9 @@ nav { align-items: center; }
 .faixa-item strong { font-size: .92rem; }
 .faixa-trilho { gap: 26px; }
 @media (min-width: 901px) { .hero { min-height: calc(100svh - 57px - 92px); } }
+
+/* Captura real do sistema */
+.desktop-real {
+  width: 100%; display: block; border-radius: 16px !important;
+  box-shadow: 0 24px 60px rgba(10,95,83,.35);
+}
