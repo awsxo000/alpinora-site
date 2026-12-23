@@ -281,3 +281,13 @@ footer a { color: var(--muted); }
   background: var(--surface);
 }
 footer img { border-radius: 7px; }
+
+/* Seletor de idioma */
+.idioma {
+  background: transparent; color: var(--muted); cursor: pointer;
+  border: 1px solid var(--border); border-radius: 999px;
+  font: inherit; font-size: .82rem; font-weight: 600;
+  height: 36px; padding: 0 8px; margin-left: 6px;
+}
+.idioma:hover { color: var(--ink); border-color: var(--brand); }
+.idioma option { color: #0f1814; }

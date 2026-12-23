@@ -1,0 +1,175 @@
+/* Alpinora Linux — idiomas: português (padrão), inglês e espanhol */
+(function () {
+  var traducoes = {
+    en: {
+      "Início": "Home",
+      "Notícias": "News",
+      "Notícias — Alpinora Linux": "News — Alpinora Linux",
+      "Changelog — Alpinora Linux": "Changelog — Alpinora Linux",
+      "Download — Alpinora Linux": "Download — Alpinora Linux",
+      "Alpinora Linux — o Alpine, pronto para o desktop": "Alpinora Linux — Alpine, ready for the desktop",
+      "ISO e ferramentas em desenvolvimento": "ISO and tools in development",
+      "O Alpine,": "Alpine,",
+      "pronto": "ready",
+      "para o desktop.": "for the desktop.",
+      "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
+        "Alpine is known for running on servers and routers: light, stable, straight to the point. Alpinora brings that base to your computer, with an installer that leaves everything working — desktop, audio, network, Bluetooth and applications, with no headaches.",
+      "Os aplicativos vêm do Flatpak e do nixpkgs, então você não fica preso ao que existe nos repositórios do Alpine.":
+        "Applications come from Flatpak and nixpkgs, so you are not limited to what exists in the Alpine repositories.",
+      "Ver os wallpapers": "See the wallpapers",
+      "Código-fonte": "Source code",
+      "A distribuição": "The distribution",
+      "A Alpinora Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.":
+        "Alpinora Linux is Alpine's light, stable base with an installer that leaves the whole desktop working — KDE Plasma, audio, network and Bluetooth, with no piece-by-piece assembly.",
+      "Acompanhar o lançamento →": "Follow the release →",
+      "O assistente": "The assistant",
+      "O ASAP verifica o estado do sistema e te orienta nas pequenas coisas do dia a dia, como usar o Nix e o Flatpak. Ele não muda nada sozinho: quem manda é você.":
+        "ASAP checks the state of your system and guides you through the small things of everyday use, like using Nix and Flatpak. It changes nothing on its own: you are in charge.",
+      "Ver o código →": "See the code →",
+      "Por que a Alpinora": "Why Alpinora",
+      "Leve": "Light",
+      "A base do Alpine, conhecida em servidores e roteadores, consome pouco e responde rápido — agora no seu desktop.":
+        "The Alpine base, known on servers and routers, uses little and responds fast — now on your desktop.",
+      "Estável": "Stable",
+      "Um sistema enxuto, com menos peças para quebrar. O que funciona hoje continua funcionando amanhã.":
+        "A lean system, with fewer parts to break. What works today keeps working tomorrow.",
+      "Completa": "Complete",
+      "Flatpak e nixpkgs resolvem a falta de aplicativos de desktop: a loja Discover e um dos maiores repositórios do mundo, à mão.":
+        "Flatpak and nixpkgs solve the lack of desktop applications: the Discover store and one of the largest repositories in the world, at hand.",
+      "140 mil+": "140k+",
+      "pacotes no nixpkgs, além de todo o catálogo Flatpak — aplicativo não vai faltar.":
+        "packages in nixpkgs, plus the entire Flatpak catalog — you will not run out of applications.",
+      "alpinora — terminal": "alpinora — terminal",
+      "O que já vem pronto": "What comes ready",
+      "Desktop KDE Plasma": "KDE Plasma desktop",
+      "Configurado e pronto para usar": "Configured and ready to use",
+      "Áudio e Bluetooth": "Audio and Bluetooth",
+      "PipeWire funcionando de fábrica": "PipeWire working out of the box",
+      "Rede": "Network",
+      "NetworkManager, sem configurar na mão": "NetworkManager, no manual setup",
+      "Energia e swap": "Power and swap",
+      "Ajustados para o desktop": "Tuned for the desktop",
+      "Aplicativos": "Applications",
+      "Flatpak com a Discover, e Nix para o nixpkgs": "Flatpak with Discover, and Nix for nixpkgs",
+      "Verifica o sistema e te orienta no dia a dia": "Checks your system and guides your everyday use",
+      "Alpinora Linux — baseado no Alpine Linux.": "Alpinora Linux — based on Alpine Linux.",
+      "Novidades do desenvolvimento da Alpinora.": "News from Alpinora's development.",
+      "Nenhuma notícia ainda.": "No news yet.",
+      "A ISO e as ferramentas estão em desenvolvimento. Quando houver algo para anunciar, aparece aqui.":
+        "The ISO and tools are in development. When there is something to announce, it will appear here.",
+      "O que mudou em cada versão da Alpinora.": "What changed in each Alpinora release.",
+      "Nenhuma versão publicada ainda.": "No releases published yet.",
+      "A primeira ISO está em desenvolvimento. As mudanças de cada versão vão ser registradas aqui.":
+        "The first ISO is in development. The changes in each release will be recorded here.",
+      "Papéis de parede da Alpinora, em 2560×1440. Clique para baixar.":
+        "Alpinora wallpapers, at 2560×1440. Click to download.",
+      "Amanhecer": "Sunrise",
+      "Curvas de nível": "Contour lines",
+      "A ISO da Alpinora, quando estiver pronta.": "The Alpinora ISO, when it is ready.",
+      "Ainda não há ISO para baixar.": "There is no ISO to download yet.",
+      "A ISO e o instalador estão em desenvolvimento. Quando a primeira versão for publicada, o link e o checksum aparecem aqui.":
+        "The ISO and installer are in development. When the first release is published, the link and checksum will appear here."
+    },
+    es: {
+      "Início": "Inicio",
+      "Notícias": "Noticias",
+      "Notícias — Alpinora Linux": "Noticias — Alpinora Linux",
+      "Changelog — Alpinora Linux": "Registro de cambios — Alpinora Linux",
+      "Download — Alpinora Linux": "Descarga — Alpinora Linux",
+      "Alpinora Linux — o Alpine, pronto para o desktop": "Alpinora Linux — Alpine, listo para el escritorio",
+      "ISO e ferramentas em desenvolvimento": "ISO y herramientas en desarrollo",
+      "O Alpine,": "Alpine,",
+      "pronto": "listo",
+      "para o desktop.": "para el escritorio.",
+      "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
+        "Alpine es conocido por funcionar en servidores y routers: ligero, estable, directo al grano. Alpinora lleva esa base a tu computadora, con un instalador que deja todo funcionando — escritorio, audio, red, Bluetooth y aplicaciones, sin dolores de cabeza.",
+      "Os aplicativos vêm do Flatpak e do nixpkgs, então você não fica preso ao que existe nos repositórios do Alpine.":
+        "Las aplicaciones vienen de Flatpak y nixpkgs, así no quedas limitado a lo que existe en los repositorios de Alpine.",
+      "Ver os wallpapers": "Ver los fondos de pantalla",
+      "Código-fonte": "Código fuente",
+      "A distribuição": "La distribución",
+      "A Alpinora Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.":
+        "Alpinora Linux es la base ligera y estable de Alpine con un instalador que deja todo el escritorio funcionando — KDE Plasma, audio, red y Bluetooth, sin montar pieza por pieza.",
+      "Acompanhar o lançamento →": "Seguir el lanzamiento →",
+      "O assistente": "El asistente",
+      "O ASAP verifica o estado do sistema e te orienta nas pequenas coisas do dia a dia, como usar o Nix e o Flatpak. Ele não muda nada sozinho: quem manda é você.":
+        "ASAP verifica el estado de tu sistema y te orienta en las pequeñas cosas del día a día, como usar Nix y Flatpak. No cambia nada por sí solo: tú mandas.",
+      "Ver o código →": "Ver el código →",
+      "Por que a Alpinora": "Por qué Alpinora",
+      "Leve": "Ligera",
+      "A base do Alpine, conhecida em servidores e roteadores, consome pouco e responde rápido — agora no seu desktop.":
+        "La base de Alpine, conocida en servidores y routers, consume poco y responde rápido — ahora en tu escritorio.",
+      "Estável": "Estable",
+      "Um sistema enxuto, com menos peças para quebrar. O que funciona hoje continua funcionando amanhã.":
+        "Un sistema austero, con menos piezas que romper. Lo que funciona hoy sigue funcionando mañana.",
+      "Completa": "Completa",
+      "Flatpak e nixpkgs resolvem a falta de aplicativos de desktop: a loja Discover e um dos maiores repositórios do mundo, à mão.":
+        "Flatpak y nixpkgs resuelven la falta de aplicaciones de escritorio: la tienda Discover y uno de los repositorios más grandes del mundo, a mano.",
+      "140 mil+": "140 mil+",
+      "pacotes no nixpkgs, além de todo o catálogo Flatpak — aplicativo não vai faltar.":
+        "paquetes en nixpkgs, además de todo el catálogo Flatpak — no te faltarán aplicaciones.",
+      "alpinora — terminal": "alpinora — terminal",
+      "O que já vem pronto": "Lo que ya viene listo",
+      "Desktop KDE Plasma": "Escritorio KDE Plasma",
+      "Configurado e pronto para usar": "Configurado y listo para usar",
+      "Áudio e Bluetooth": "Audio y Bluetooth",
+      "PipeWire funcionando de fábrica": "PipeWire funcionando de fábrica",
+      "Rede": "Red",
+      "NetworkManager, sem configurar na mão": "NetworkManager, sin configurar a mano",
+      "Energia e swap": "Energía y swap",
+      "Ajustados para o desktop": "Ajustados para el escritorio",
+      "Aplicativos": "Aplicaciones",
+      "Flatpak com a Discover, e Nix para o nixpkgs": "Flatpak con Discover, y Nix para nixpkgs",
+      "Verifica o sistema e te orienta no dia a dia": "Verifica tu sistema y te orienta en el día a día",
+      "Alpinora Linux — baseado no Alpine Linux.": "Alpinora Linux — basado en Alpine Linux.",
+      "Novidades do desenvolvimento da Alpinora.": "Novedades del desarrollo de Alpinora.",
+      "Nenhuma notícia ainda.": "Aún no hay noticias.",
+      "A ISO e as ferramentas estão em desenvolvimento. Quando houver algo para anunciar, aparece aqui.":
+        "La ISO y las herramientas están en desarrollo. Cuando haya algo que anunciar, aparecerá aquí.",
+      "O que mudou em cada versão da Alpinora.": "Qué cambió en cada versión de Alpinora.",
+      "Nenhuma versão publicada ainda.": "Aún no hay versiones publicadas.",
+      "A primeira ISO está em desenvolvimento. As mudanças de cada versão vão ser registradas aqui.":
+        "La primera ISO está en desarrollo. Los cambios de cada versión se registrarán aquí.",
+      "Papéis de parede da Alpinora, em 2560×1440. Clique para baixar.":
+        "Fondos de pantalla de Alpinora, en 2560×1440. Haz clic para descargar.",
+      "Amanhecer": "Amanecer",
+      "Curvas de nível": "Curvas de nivel",
+      "A ISO da Alpinora, quando estiver pronta.": "La ISO de Alpinora, cuando esté lista.",
+      "Ainda não há ISO para baixar.": "Aún no hay ISO para descargar.",
+      "A ISO e o instalador estão em desenvolvimento. Quando a primeira versão for publicada, o link e o checksum aparecem aqui.":
+        "La ISO y el instalador están en desarrollo. Cuando se publique la primera versión, el enlace y el checksum aparecerán aquí."
+    }
+  };
+
+  var originais = new WeakMap();
+  function aplicar(idioma) {
+    document.documentElement.lang = idioma === "pt" ? "pt-BR" : idioma;
+    var mapa = traducoes[idioma] || {};
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    var nos = [];
+    while (walker.nextNode()) nos.push(walker.currentNode);
+    nos.forEach(function (no) {
+      if (!originais.has(no)) originais.set(no, no.nodeValue);
+      var original = originais.get(no);
+      var chave = original.trim();
+      if (mapa[chave]) no.nodeValue = original.replace(chave, mapa[chave]);
+      else no.nodeValue = original;
+    });
+    if (!originais.has(document)) originais.set(document, document.title);
+    var titulo = originais.get(document);
+    document.title = mapa[titulo] || titulo;
+    var seletor = document.querySelector(".idioma");
+    if (seletor) seletor.value = idioma;
+    localStorage.setItem("idioma", idioma);
+  }
+
+  window.alpinoraIdioma = function () { return localStorage.getItem("idioma") || "pt"; };
+  document.addEventListener("DOMContentLoaded", function () {
+    var seletor = document.querySelector(".idioma");
+    if (seletor) seletor.addEventListener("change", function () {
+      aplicar(seletor.value);
+      location.reload();
+    });
+    aplicar(window.alpinoraIdioma());
+  });
+})();

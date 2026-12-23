@@ -33,6 +33,11 @@
       <a href="wallpapers.html">Wallpapers</a>
       <a href="download.html">Download</a>
       <a href="https://github.com/awsxo000/alpinora-linux">GitHub</a>
+      <select class="idioma" aria-label="Idioma / Language / Idioma" title="Idioma / Language / Idioma">
+        <option value="pt">PT</option>
+        <option value="en">EN</option>
+        <option value="es">ES</option>
+      </select>
       <button class="tema" type="button" aria-label="Alternar tema" title="Alternar tema"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg></button>
     </nav>
   </div>
@@ -122,7 +127,22 @@
 (function () {
   var el = document.getElementById("terminal-texto");
   if (!el) return;
-  var linhas = [
+  var idiomaT = localStorage.getItem("idioma") || "pt";
+  var linhas = idiomaT === "en" ? [
+    { tipo: "cmd", texto: "alpinora install" },
+    { tipo: "ok", texto: "KDE Plasma ready" },
+    { tipo: "ok", texto: "PipeWire + Bluetooth working" },
+    { tipo: "ok", texto: "Flatpak and nixpkgs available" },
+    { tipo: "cmd", texto: "asap check" },
+    { tipo: "ok", texto: "Healthy system. Enjoy your desktop!" }
+  ] : idiomaT === "es" ? [
+    { tipo: "cmd", texto: "alpinora instalar" },
+    { tipo: "ok", texto: "KDE Plasma listo" },
+    { tipo: "ok", texto: "PipeWire + Bluetooth funcionando" },
+    { tipo: "ok", texto: "Flatpak y nixpkgs disponibles" },
+    { tipo: "cmd", texto: "asap verificar" },
+    { tipo: "ok", texto: "Sistema saludable. ¡Buen escritorio!" }
+  ] : [
     { tipo: "cmd", texto: "alpinora instalar" },
     { tipo: "ok", texto: "KDE Plasma pronto" },
     { tipo: "ok", texto: "PipeWire + Bluetooth funcionando" },
@@ -169,7 +189,10 @@
 (function () {
   var el = document.getElementById("gira");
   if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var palavras = ["pronto", "leve", "estável", "completo"];
+  var idioma = localStorage.getItem("idioma") || "pt";
+  var palavras = idioma === "en" ? ["ready", "light", "stable", "complete"]
+    : idioma === "es" ? ["listo", "ligero", "estable", "completo"]
+    : ["pronto", "leve", "estável", "completo"];
   var i = 0;
   var ctx = document.createElement("canvas").getContext("2d");
   function largura(palavra) {
@@ -189,5 +212,6 @@
   }, 2600);
 })();
 </script>
+<script src="i18n.js"></script>
 </body>
 </html>
