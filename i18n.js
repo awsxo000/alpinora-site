@@ -69,7 +69,7 @@
       "Ainda não há ISO para baixar.": "There is no ISO to download yet.",
       "A ISO e o instalador estão em desenvolvimento. Quando a primeira versão for publicada, o link e o checksum aparecem aqui.":
         "The ISO and installer are in development. When the first release is published, the link and checksum will appear here.",
-      "Alpinora Linux, uma distribuição para todos.": "Alpinora Linux, a distribution for everyone.",
+      "Alpinora Linux. Para todos, inclusive você.": "Alpinora Linux. For everyone, including you.",
       "Alternar tema": "Toggle theme",
       "Terminal da Alpinora": "Alpinora terminal",
       "Aurora boreal verde sobre pico nevado, céu noturno": "Green aurora borealis over a snowy peak, night sky",
@@ -145,7 +145,7 @@
       "Ainda não há ISO para baixar.": "Aún no hay ISO para descargar.",
       "A ISO e o instalador estão em desenvolvimento. Quando a primeira versão for publicada, o link e o checksum aparecem aqui.":
         "La ISO y el instalador están en desarrollo. Cuando se publique la primera versión, el enlace y el checksum aparecerán aquí.",
-      "Alpinora Linux, uma distribuição para todos.": "Alpinora Linux, una distribución para todos.",
+      "Alpinora Linux. Para todos, inclusive você.": "Alpinora Linux. Para todos, incluido tú.",
       "Alternar tema": "Cambiar tema",
       "Terminal da Alpinora": "Terminal de Alpinora",
       "Aurora boreal verde sobre pico nevado, céu noturno": "Aurora boreal verde sobre un pico nevado, cielo nocturno",
