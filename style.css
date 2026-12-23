@@ -272,3 +272,12 @@ footer a { color: var(--muted); }
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .pacotes p { color: var(--muted); margin: 10px auto 0; max-width: 34em; }
+
+/* Moldura rente ao íbex */
+.brand img, footer img {
+  border: 1.5px solid var(--brand);
+  border-radius: 10px;
+  padding: 2px;
+  background: var(--surface);
+}
+footer img { border-radius: 7px; }
