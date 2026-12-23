@@ -487,3 +487,41 @@ footer img { border-radius: 7px; }
 .idioma select, .menu-btn { border-radius: 10px !important; }
 .nav-aberta { border-radius: 14px !important; }
 .brand img, footer img { border-radius: 0 !important; }
+
+/* Desktop KDE desenhado */
+.desktop {
+  position: relative; max-width: 760px; margin: 0 auto; aspect-ratio: 16/9;
+  border-radius: 16px !important; overflow: hidden;
+  background:
+    radial-gradient(60% 80% at 20% 10%, rgba(43,191,165,.55), transparent 60%),
+    radial-gradient(50% 70% at 85% 20%, rgba(163,214,53,.28), transparent 60%),
+    linear-gradient(160deg, #0d2b26, #0a5f53 55%, #0b1412);
+  box-shadow: 0 24px 60px rgba(10,95,83,.35);
+}
+.desktop-logo { position: absolute; width: 26%; left: 8%; top: 16%; opacity: .95; }
+.desktop-janela {
+  position: absolute; right: 7%; top: 14%; width: 46%;
+  background: rgba(255,255,255,.96); border-radius: 12px !important;
+  box-shadow: 0 16px 40px rgba(0,0,0,.35); padding: 0 0 18px; text-align: left;
+  animation: flutua 5s ease-in-out infinite;
+}
+@keyframes flutua { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+.desktop-janela-barra {
+  display: flex; align-items: center; gap: 10px; padding: 9px 14px;
+  background: #e3f2ee; border-radius: 12px 12px 0 0 !important;
+  font-size: .82rem; font-weight: 700; color: #0a5f53;
+}
+.desktop-janela-barra span { margin-right: auto; }
+.desktop-janela-barra i { font-style: normal; opacity: .55; font-size: .72rem; }
+.desktop-ok { margin: 16px 16px 4px; font-weight: 700; color: #0f7b6c; }
+.desktop-sub { margin: 0 16px; font-size: .85rem; color: #5a6b63; }
+.desktop-painel {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 44px;
+  display: flex; align-items: center; gap: 12px; padding: 0 16px;
+  background: rgba(11,20,18,.72); backdrop-filter: blur(8px);
+}
+.desktop-iniciar { color: #2bbfa5; font-size: 1.05rem; }
+.desktop-icone { width: 22px; height: 22px; border-radius: 6px !important; background: rgba(255,255,255,.28); }
+.desktop-icone.ativo { background: #2bbfa5; }
+.desktop-relogio { margin-left: auto; color: #e3f2ee; font-size: .85rem; font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { .desktop-janela { animation: none; } }
