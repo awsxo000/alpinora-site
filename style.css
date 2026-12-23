@@ -420,3 +420,22 @@ body::before {
 .adesivo-b { top: -20px; left: 6px; transform: rotate(-9deg); }
 .adesivo-c { top: -24px; right: 14px; transform: rotate(-6deg); width: 54px; height: 54px; }
 @media (max-width: 640px) { .adesivo { width: 48px; height: 48px; } .adesivo-c { width: 42px; height: 42px; } }
+
+/* Moldura só em volta do conteúdo */
+body::before { content: none; }
+main.wrap {
+  border: 2px solid var(--brand); border-radius: 24px;
+  margin-top: 18px; margin-bottom: 28px;
+  padding-left: 28px; padding-right: 28px;
+}
+@media (max-width: 640px) {
+  main.wrap { margin-left: 10px; margin-right: 10px; padding-left: 18px; padding-right: 18px; border-radius: 20px; }
+}
+/* Adesivo da cabrinha, sem caixinha */
+.adesivo {
+  border: none; background: transparent; box-shadow: none; padding: 0;
+  width: 92px; height: 92px;
+  filter: drop-shadow(0 6px 10px rgba(15,24,20,.18));
+}
+.adesivo-c { width: 76px; height: 76px; }
+@media (max-width: 640px) { .adesivo { width: 68px; height: 68px; } .adesivo-c { width: 58px; height: 58px; } }
