@@ -545,3 +545,4 @@ footer img { border-radius: 7px; }
 
 /* Desktop sempre visível */
 .centro, .desktop { opacity: 1 !important; visibility: visible !important; transform: none !important; }
+.desktop { width: min(760px, 100%); }
