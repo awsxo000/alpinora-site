@@ -3,8 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#f3f5f3">
 <title>Alpinora Linux — o Alpine, pronto para o desktop</title>
 <meta name="description" content="O Alpine Linux, pronto para o desktop: instalador que deixa tudo funcionando, com aplicativos via Flatpak e nixpkgs.">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -13,12 +11,13 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<script>document.documentElement.dataset.theme=localStorage.getItem("tema")||"light";</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/logo-ibex.png" alt="">Alpinora Linux</a>
+    <a class="brand" href="index.html"><img src="assets/logo-ibex.png" alt="" data-logo>Alpinora Linux</a>
     <nav>
       <a href="index.html" aria-current="page">Início</a>
       <a href="noticias.html">Notícias</a>
@@ -26,13 +25,14 @@
       <a href="wallpapers.html">Wallpapers</a>
       <a href="download.html">Download</a>
       <a href="https://github.com/awsxo000/alpinora-linux">GitHub</a>
+      <button class="tema" type="button">Tema escuro</button>
     </nav>
   </div>
 </header>
 
 <main class="wrap">
   <section class="hero">
-    <img class="logo" src="assets/logo-ibex.png" alt="Logo da Alpinora Linux: íbex geométrico verde">
+    <img class="logo" src="assets/logo-ibex.png" alt="Logo da Alpinora Linux: íbex geométrico verde" data-logo>
     <h1>Alpinora Linux</h1>
     <p class="tagline">O Alpine, pronto para o desktop.</p>
     <p>O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.</p>
@@ -51,14 +51,30 @@
     </ul>
   </section>
 </main>
-
 <footer>
   <div class="wrap">
-    <img src="assets/logo-ibex.png" alt="">
+    <img src="assets/logo-ibex.png" alt="" data-logo>
     <span>Alpinora Linux — baseado no Alpine Linux.</span>
     <a href="https://github.com/awsxo000/alpinora-linux">Código-fonte</a>
     <a href="https://github.com/awsxo000/alpinora-site">Site</a>
   </div>
 </footer>
+<script>
+(function () {
+  var btn = document.querySelector(".tema");
+  function aplicar(tema) {
+    document.documentElement.dataset.theme = tema;
+    localStorage.setItem("tema", tema);
+    btn.textContent = tema === "dark" ? "Tema claro" : "Tema escuro";
+    document.querySelectorAll("[data-logo]").forEach(function (img) {
+      img.src = tema === "dark" ? "assets/logo-ibex-escuro.png" : "assets/logo-ibex.png";
+    });
+  }
+  aplicar(document.documentElement.dataset.theme || "light");
+  btn.addEventListener("click", function () {
+    aplicar(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+  });
+})();
+</script>
 </body>
 </html>
