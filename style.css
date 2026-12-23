@@ -555,3 +555,15 @@ footer img { border-radius: 7px; }
   .hero { min-height: calc(82svh - 57px); padding-top: 40px; padding-bottom: 40px; }
   .hero-texto { max-width: 760px; }
 }
+
+/* Idioma e tema agrupados no fim do header */
+.idioma {
+  margin-left: 10px; padding-left: 16px;
+  border-left: 1px solid var(--border);
+  height: 24px; align-self: center; cursor: pointer;
+}
+.tema {
+  width: 36px; height: 36px; padding: 0;
+  display: grid; place-items: center; align-self: center; cursor: pointer;
+}
+nav { align-items: center; }
