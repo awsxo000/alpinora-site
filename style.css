@@ -97,3 +97,17 @@ footer {
 footer .wrap { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
 footer img { width: 24px; height: 24px; object-fit: contain; }
 footer a { color: var(--muted); }
+
+/* Wallpapers */
+.galeria { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 640px) { .galeria { grid-template-columns: 1fr; } }
+.papel { margin: 0; }
+.papel img {
+  width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block;
+  border: 1px solid var(--border); border-radius: 12px;
+}
+.papel figcaption {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding: 10px 2px 0; font-size: .95rem;
+}
+.papel .res { color: var(--muted); font-family: "JetBrains Mono", ui-monospace, monospace; font-size: .8rem; }
