@@ -2,7 +2,7 @@
 (function () {
   var traducoes = {
     en: {
-      "Feito com": "Built with",
+      "Já vem pronto com": "Ready out of the box with",
       "Perguntas frequentes": "Frequently asked questions",
       "O Ibex é baseado em quê?": "What is Ibex based on?",
       "No Alpine Linux, conhecido em servidores e roteadores pela leveza e estabilidade. O Ibex traz essa base para o desktop, pronta para usar.": "On Alpine Linux, known on servers and routers for being light and stable. Ibex brings that base to the desktop, ready to use.",
@@ -106,7 +106,7 @@
       "Três ângulos ascendentes em verde sobre fundo claro": "Three ascending green angles on a light background",
     },
     es: {
-      "Feito com": "Hecho con",
+      "Já vem pronto com": "Listo de fábrica con",
       "Perguntas frequentes": "Preguntas frecuentes",
       "O Ibex é baseado em quê?": "¿En qué se basa Ibex?",
       "No Alpine Linux, conhecido em servidores e roteadores pela leveza e estabilidade. O Ibex traz essa base para o desktop, pronta para usar.": "En Alpine Linux, conocido en servidores y routers por su ligereza y estabilidad. Ibex trae esa base al escritorio, lista para usar.",
