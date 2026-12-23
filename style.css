@@ -546,3 +546,12 @@ footer img { border-radius: 7px; }
 /* Desktop sempre visível */
 .centro, .desktop { opacity: 1 !important; visibility: visible !important; transform: none !important; }
 .desktop { width: min(760px, 100%); }
+
+/* Desktop: header compacto em uma linha, menos respiro */
+@media (min-width: 721px) {
+  .wrap { max-width: 1120px; }
+  header .wrap { flex-wrap: nowrap; padding-top: 10px; padding-bottom: 10px; gap: 20px; }
+  nav { flex-wrap: nowrap; gap: 18px; }
+  .hero { min-height: calc(82svh - 57px); padding-top: 40px; padding-bottom: 40px; }
+  .hero-texto { max-width: 760px; }
+}
