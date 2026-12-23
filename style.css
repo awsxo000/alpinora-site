@@ -465,3 +465,10 @@ main.wrap { border: none; margin-top: 0; margin-bottom: 0; }
 }
 footer img { border-radius: 7px; }
 .produtos::before, .recursos::before, .pacotes::before, .centro::before, .pronto::before { content: none; }
+
+/* Clean: cantos retos, sem linhas divisórias */
+.card, .produto, .pilar, .wall, .terminal, .btn, .pill, .lang select, .menu-btn, .nav-aberta, .vazio {
+  border-radius: 0 !important;
+}
+.brand img, footer img { border-radius: 0; }
+.produtos, .recursos, .pacotes, .centro, .pronto { border-top: none; }
