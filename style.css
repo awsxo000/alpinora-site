@@ -614,3 +614,16 @@ nav { align-items: center; }
 .faixa-item img { width: 26px; height: 26px; object-fit: contain; }
 .faixa-item strong { font-size: 1.05rem; white-space: nowrap; }
 :root[data-theme="dark"] .faixa-item img { filter: brightness(1.25); }
+
+/* Faixa em destaque, fechando a primeira tela */
+.feito-com {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 22px 0 24px;
+  margin: 0 calc(50% - 50vw) 56px;
+}
+.produtos { margin-top: 0; }
+@media (min-width: 901px) {
+  .hero { min-height: calc(100svh - 57px - 118px); }
+}
