@@ -472,3 +472,7 @@ footer img { border-radius: 7px; }
 }
 .brand img, footer img { border-radius: 0; }
 .produtos, .recursos, .pacotes, .centro, .pronto { border-top: none; }
+
+/* TODOS os cantos retos */
+* { border-radius: 0 !important; }
+.terminal-barra span, .status .ponto { border-radius: 50% !important; }
