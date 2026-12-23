@@ -43,7 +43,7 @@
     <div class="hero-texto">
       <span class="status"><span class="ponto"></span>ISO e ferramentas em desenvolvimento</span>
       <h1>Alpinora Linux</h1>
-      <p class="tagline">O Alpine, pronto para o desktop.</p>
+      <p class="tagline">O Alpine, <span class="gira" id="gira">pronto</span> para o desktop.</p>
       <p>O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.</p>
       <p>Os aplicativos vêm do Flatpak e do nixpkgs, então você não fica preso ao que existe nos repositórios do Alpine.</p>
       <div class="acoes">
@@ -51,6 +51,30 @@
         <a class="botao fantasma" href="https://github.com/awsxo000/alpinora-linux">Código-fonte</a>
       </div>
     </div>
+  </section>
+  <section class="produtos">
+    <article>
+      <h2>A distribuição</h2>
+      <p>A Alpinora Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.</p>
+      <a href="download.html">Baixar a ISO →</a>
+    </article>
+    <article>
+      <h2>O assistente</h2>
+      <p>O ASAP verifica o estado do sistema e te orienta nas pequenas coisas do dia a dia, como usar o Nix e o Flatpak. Ele não muda nada sozinho: quem manda é você.</p>
+      <a href="https://github.com/awsxo000/alpinora-linux">Ver o código →</a>
+    </article>
+  </section>
+  <section class="recursos">
+    <h2>Por que a Alpinora</h2>
+    <div class="tres">
+      <article><h3>Leve</h3><p>A base do Alpine, conhecida em servidores e roteadores, consome pouco e responde rápido — agora no seu desktop.</p></article>
+      <article><h3>Estável</h3><p>Um sistema enxuto, com menos peças para quebrar. O que funciona hoje continua funcionando amanhã.</p></article>
+      <article><h3>Completa</h3><p>Flatpak e nixpkgs resolvem a falta de aplicativos de desktop: a loja Discover e um dos maiores repositórios do mundo, à mão.</p></article>
+    </div>
+  </section>
+  <section class="pacotes">
+    <strong>140 mil+</strong>
+    <p>pacotes no nixpkgs, além de todo o catálogo Flatpak — aplicativo não vai faltar.</p>
   </section>
   <section class="centro" aria-label="Terminal da Alpinora">
     <div class="terminal">
@@ -139,6 +163,22 @@
     }
   }
   rodar();
+})();
+</script>
+<script>
+(function () {
+  var el = document.getElementById("gira");
+  if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var palavras = ["pronto", "leve", "estável", "completo"];
+  var i = 0;
+  setInterval(function () {
+    el.classList.add("troca");
+    setTimeout(function () {
+      i = (i + 1) % palavras.length;
+      el.textContent = palavras[i];
+      el.classList.remove("troca");
+    }, 320);
+  }, 2600);
 })();
 </script>
 </body>
