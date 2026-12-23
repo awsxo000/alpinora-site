@@ -359,3 +359,9 @@ footer img { border-radius: 7px; }
   .slogan { margin: -10px 0 18px; font-size: 1rem; }
   .hero p { font-size: 1rem; margin-bottom: 12px; }
 }
+
+/* Frase dinâmica sempre em uma linha */
+.hero .tagline { white-space: nowrap; }
+@media (max-width: 720px) {
+  .hero .tagline { font-size: min(1.2rem, 5.4vw); }
+}
