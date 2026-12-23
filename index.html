@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alpinora Linux — o Alpine, pronto para o desktop</title>
+<title>Ibex Linux — o Alpine, pronto para o desktop</title>
 <meta name="description" content="O Alpine Linux, pronto para o desktop: instalador que deixa tudo funcionando, com aplicativos via Flatpak e nixpkgs.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Alpinora Linux">
-<meta property="og:title" content="Alpinora Linux — o Alpine, pronto para o desktop">
+<meta property="og:site_name" content="Ibex Linux">
+<meta property="og:title" content="Ibex Linux — o Alpine, pronto para o desktop">
 <meta property="og:description" content="O Alpine Linux, pronto para o desktop: instalador que deixa tudo funcionando, com aplicativos via Flatpak e nixpkgs.">
 <meta property="og:image" content="https://alpinora-linux.pages.dev/assets/og-preview.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -25,7 +25,7 @@
 <body>
 <header>
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/logo-ibex.png" alt="" data-logo>Alpinora Linux</a>
+    <a class="brand" href="index.html"><img src="assets/logo-ibex.png" alt="" data-logo>Ibex Linux</a>
     <nav>
       <a href="index.html" aria-current="page">Início</a>
       <a href="noticias.html">Notícias</a>
@@ -33,7 +33,7 @@
       <a href="changelog.html">Changelog</a>
       <a href="wallpapers.html">Wallpapers</a>
       <a href="download.html">Download</a>
-      <a href="https://github.com/awsxo000/alpinora-linux">GitHub</a>
+      <a href="https://github.com/awsxo000/ibex-linux">GitHub</a>
       <select class="idioma" aria-label="Idioma / Language / Idioma" title="Idioma / Language / Idioma">
         <option value="pt">PT</option>
         <option value="en">EN</option>
@@ -48,10 +48,10 @@
   <section class="hero">
     <div class="hero-texto">
       <span class="status"><span class="ponto"></span>Status da ISO: Alpha</span>
-      <h1>Alpinora Linux</h1>
+      <h1>Ibex Linux</h1>
       <p class="tagline">Para quem <span class="gira" id="gira">estuda</span>.</p>
-      <p class="slogan">Alpinora Linux. Para todos, inclusive você.</p>
-      <p>O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.</p>
+      <p class="slogan">Ibex Linux. Para todos, inclusive você.</p>
+      <p>O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Ibex traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.</p>
       <p>Os aplicativos vêm do Flatpak e do nixpkgs, então você não fica preso ao que existe nos repositórios do Alpine.</p>
       <div class="acoes">
         <a class="botao" href="documentacao.html">Conhecer o Alpine</a>
@@ -62,17 +62,17 @@
     <img class="adesivo adesivo-a" src="assets/adesivo-cabrinha.png" alt="" aria-hidden="true">
     <article>
       <h2>A distribuição</h2>
-      <p>A Alpinora Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.</p>
+      <p>A Ibex Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.</p>
       <a href="download.html">Acompanhar o lançamento →</a>
     </article>
     <article>
       <h2>O assistente</h2>
       <p>O ASAP verifica o estado do sistema e te orienta nas pequenas coisas do dia a dia, como usar o Nix e o Flatpak. Ele não muda nada sozinho: quem manda é você.</p>
-      <a href="https://github.com/awsxo000/alpinora-linux">Ver o código →</a>
+      <a href="https://github.com/awsxo000/ibex-linux">Ver o código →</a>
     </article>
   </section>
   <section class="recursos">
-    <h2>Por que a Alpinora</h2>
+    <h2>Por que a Ibex</h2>
     <div class="tres">
       <article><h3>Leve</h3><p>A base do Alpine, conhecida em servidores e roteadores, consome pouco e responde rápido — agora no seu desktop.</p></article>
       <article><h3>Estável</h3><p>Um sistema enxuto, com menos peças para quebrar. O que funciona hoje continua funcionando amanhã.</p></article>
@@ -84,9 +84,9 @@
     <strong>140 mil+</strong>
     <p>pacotes no nixpkgs, além de todo o catálogo Flatpak — aplicativo não vai faltar.</p>
   </section>
-  <section class="centro" aria-label="Terminal da Alpinora">
+  <section class="centro" aria-label="Terminal da Ibex">
     <div class="terminal">
-      <div class="terminal-barra"><span></span><span></span><span></span><em>alpinora — terminal</em></div>
+      <div class="terminal-barra"><span></span><span></span><span></span><em>ibex — terminal</em></div>
       <pre id="terminal-texto" aria-hidden="true"></pre>
     </div>
   </section>
@@ -106,8 +106,8 @@
 <footer>
   <div class="wrap">
     <img src="assets/logo-ibex.png" alt="" data-logo>
-    <span>Alpinora Linux — baseado no Alpine Linux.</span>
-    <a href="https://github.com/awsxo000/alpinora-linux">Código-fonte</a>
+    <span>Ibex Linux — baseado no Alpine Linux.</span>
+    <a href="https://github.com/awsxo000/ibex-linux">Código-fonte</a>
   </div>
 </footer>
 <script>
@@ -133,21 +133,21 @@
   if (!el) return;
   var idiomaT = localStorage.getItem("idioma") || "pt";
   var linhas = idiomaT === "en" ? [
-    { tipo: "cmd", texto: "alpinora install" },
+    { tipo: "cmd", texto: "ibex install" },
     { tipo: "ok", texto: "KDE Plasma ready" },
     { tipo: "ok", texto: "PipeWire + Bluetooth working" },
     { tipo: "ok", texto: "Flatpak and nixpkgs available" },
     { tipo: "cmd", texto: "asap check" },
     { tipo: "ok", texto: "Healthy system. Enjoy your desktop!" }
   ] : idiomaT === "es" ? [
-    { tipo: "cmd", texto: "alpinora instalar" },
+    { tipo: "cmd", texto: "ibex instalar" },
     { tipo: "ok", texto: "KDE Plasma listo" },
     { tipo: "ok", texto: "PipeWire + Bluetooth funcionando" },
     { tipo: "ok", texto: "Flatpak y nixpkgs disponibles" },
     { tipo: "cmd", texto: "asap verificar" },
     { tipo: "ok", texto: "Sistema saludable. ¡Buen escritorio!" }
   ] : [
-    { tipo: "cmd", texto: "alpinora instalar" },
+    { tipo: "cmd", texto: "ibex instalar" },
     { tipo: "ok", texto: "KDE Plasma pronto" },
     { tipo: "ok", texto: "PipeWire + Bluetooth funcionando" },
     { tipo: "ok", texto: "Flatpak e nixpkgs disponíveis" },

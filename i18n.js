@@ -1,33 +1,33 @@
-/* Alpinora Linux — idiomas: português (padrão), inglês e espanhol */
+/* Ibex Linux — idiomas: português (padrão), inglês e espanhol */
 (function () {
   var traducoes = {
     en: {
       "Início": "Home",
       "Notícias": "News",
-      "Notícias — Alpinora Linux": "News — Alpinora Linux",
-      "Changelog — Alpinora Linux": "Changelog — Alpinora Linux",
-      "Download — Alpinora Linux": "Download — Alpinora Linux",
-      "Alpinora Linux — o Alpine, pronto para o desktop": "Alpinora Linux — Alpine, ready for the desktop",
+      "Notícias — Ibex Linux": "News — Ibex Linux",
+      "Changelog — Ibex Linux": "Changelog — Ibex Linux",
+      "Download — Ibex Linux": "Download — Ibex Linux",
+      "Ibex Linux — o Alpine, pronto para o desktop": "Ibex Linux — Alpine, ready for the desktop",
       "Status da ISO: Alpha": "ISO status: Alpha",
       "Para quem": "For those who",
       "estuda": "studies",
       "Conhecer o Alpine": "Discover Alpine",
       
-      "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
-        "Alpine is known for running on servers and routers: light, stable, straight to the point. Alpinora brings that base to your computer, with an installer that leaves everything working — desktop, audio, network, Bluetooth and applications, with no headaches.",
+      "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Ibex traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
+        "Alpine is known for running on servers and routers: light, stable, straight to the point. Ibex brings that base to your computer, with an installer that leaves everything working — desktop, audio, network, Bluetooth and applications, with no headaches.",
       "Os aplicativos vêm do Flatpak e do nixpkgs, então você não fica preso ao que existe nos repositórios do Alpine.":
         "Applications come from Flatpak and nixpkgs, so you are not limited to what exists in the Alpine repositories.",
       "Ver os wallpapers": "See the wallpapers",
       "Código-fonte": "Source code",
       "A distribuição": "The distribution",
-      "A Alpinora Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.":
-        "Alpinora Linux is Alpine's light, stable base with an installer that leaves the whole desktop working — KDE Plasma, audio, network and Bluetooth, with no piece-by-piece assembly.",
+      "A Ibex Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.":
+        "Ibex Linux is Alpine's light, stable base with an installer that leaves the whole desktop working — KDE Plasma, audio, network and Bluetooth, with no piece-by-piece assembly.",
       "Acompanhar o lançamento →": "Follow the release →",
       "O assistente": "The assistant",
       "O ASAP verifica o estado do sistema e te orienta nas pequenas coisas do dia a dia, como usar o Nix e o Flatpak. Ele não muda nada sozinho: quem manda é você.":
         "ASAP checks the state of your system and guides you through the small things of everyday use, like using Nix and Flatpak. It changes nothing on its own: you are in charge.",
       "Ver o código →": "See the code →",
-      "Por que a Alpinora": "Why Alpinora",
+      "Por que a Ibex": "Why Ibex",
       "Leve": "Light",
       "A base do Alpine, conhecida em servidores e roteadores, consome pouco e responde rápido — agora no seu desktop.":
         "The Alpine base, known on servers and routers, uses little and responds fast — now on your desktop.",
@@ -40,7 +40,7 @@
       "140 mil+": "140k+",
       "pacotes no nixpkgs, além de todo o catálogo Flatpak — aplicativo não vai faltar.":
         "packages in nixpkgs, plus the entire Flatpak catalog — you will not run out of applications.",
-      "alpinora — terminal": "alpinora — terminal",
+      "ibex — terminal": "ibex — terminal",
       "O que já vem pronto": "What comes ready",
       "Desktop KDE Plasma": "KDE Plasma desktop",
       "Configurado e pronto para usar": "Configured and ready to use",
@@ -53,37 +53,37 @@
       "Aplicativos": "Applications",
       "Flatpak com a Discover, e Nix para o nixpkgs": "Flatpak with Discover, and Nix for nixpkgs",
       "Verifica o sistema e te orienta no dia a dia": "Checks your system and guides your everyday use",
-      "Alpinora Linux — baseado no Alpine Linux.": "Alpinora Linux — based on Alpine Linux.",
-      "Novidades do desenvolvimento da Alpinora.": "News from Alpinora's development.",
+      "Ibex Linux — baseado no Alpine Linux.": "Ibex Linux — based on Alpine Linux.",
+      "Novidades do desenvolvimento da Ibex.": "News from Ibex's development.",
       "Nenhuma notícia ainda.": "No news yet.",
       "A ISO e as ferramentas estão em desenvolvimento. Quando houver algo para anunciar, aparece aqui.":
         "The ISO and tools are in development. When there is something to announce, it will appear here.",
-      "O que mudou em cada versão da Alpinora.": "What changed in each Alpinora release.",
+      "O que mudou em cada versão da Ibex.": "What changed in each Ibex release.",
       "Nenhuma versão publicada ainda.": "No releases published yet.",
       "A primeira ISO está em desenvolvimento. As mudanças de cada versão vão ser registradas aqui.":
         "The first ISO is in development. The changes in each release will be recorded here.",
-      "Papéis de parede da Alpinora, em 2560×1440. Clique para baixar.":
-        "Alpinora wallpapers, at 2560×1440. Click to download.",
+      "Papéis de parede da Ibex, em 2560×1440. Clique para baixar.":
+        "Ibex wallpapers, at 2560×1440. Click to download.",
       "Amanhecer": "Sunrise",
       "Curvas de nível": "Contour lines",
-      "A ISO da Alpinora, quando estiver pronta.": "The Alpinora ISO, when it is ready.",
+      "A ISO da Ibex, quando estiver pronta.": "The Ibex ISO, when it is ready.",
       "Ainda não há ISO para baixar.": "There is no ISO to download yet.",
       "A ISO e o instalador estão em desenvolvimento. Quando a primeira versão for publicada, o link e o checksum aparecem aqui.":
         "The ISO and installer are in development. When the first release is published, the link and checksum will appear here.",
-      "Alpinora Linux. Para todos, inclusive você.": "Alpinora Linux. For everyone, including you.",
+      "Ibex Linux. Para todos, inclusive você.": "Ibex Linux. For everyone, including you.",
       "Documentação": "Documentation",
-      "Documentação — Alpinora Linux": "Documentation — Alpinora Linux",
-      "Conheça o projeto: o que é a Alpinora, como ela funciona e o que vem por aí. Esta página cresce junto com a distribuição.": "Get to know the project: what Alpinora is, how it works and what comes next. This page grows along with the distribution.",
-      "O que é a Alpinora": "What Alpinora is",
-      "A Alpinora Linux é uma distribuição baseada no Alpine Linux. O Alpine é conhecido por rodar em servidores e roteadores: leve, estável e direto ao ponto. A Alpinora traz essa base para o desktop, com um instalador que já deixa tudo funcionando — sem montar o sistema peça por peça.": "Alpinora Linux is a distribution based on Alpine Linux. Alpine is known for running on servers and routers: light, stable and straight to the point. Alpinora brings that base to the desktop, with an installer that leaves everything working — no assembling the system piece by piece.",
+      "Documentação — Ibex Linux": "Documentation — Ibex Linux",
+      "Conheça o projeto: o que é a Ibex, como ela funciona e o que vem por aí. Esta página cresce junto com a distribuição.": "Get to know the project: what Ibex is, how it works and what comes next. This page grows along with the distribution.",
+      "O que é a Ibex": "What Ibex is",
+      "A Ibex Linux é uma distribuição baseada no Alpine Linux. O Alpine é conhecido por rodar em servidores e roteadores: leve, estável e direto ao ponto. A Ibex traz essa base para o desktop, com um instalador que já deixa tudo funcionando — sem montar o sistema peça por peça.": "Ibex Linux is a distribution based on Alpine Linux. Alpine is known for running on servers and routers: light, stable and straight to the point. Ibex brings that base to the desktop, with an installer that leaves everything working — no assembling the system piece by piece.",
       "Instalação": "Installation",
       "A ISO e o instalador estão em desenvolvimento. A ideia é simples: você instala e o desktop já vem pronto — KDE Plasma, áudio com PipeWire, rede com NetworkManager e Bluetooth funcionando de fábrica. Quando a primeira versão for publicada, o passo a passo completo aparece aqui.": "The ISO and installer are in development. The idea is simple: you install it and the desktop comes ready — KDE Plasma, PipeWire audio, NetworkManager networking and Bluetooth working out of the box. When the first release is published, the full step-by-step will appear here.",
-      "O ponto fraco do Alpine no desktop sempre foi a falta de aplicativos. A Alpinora resolve isso com duas fontes: o Flatpak, com a loja Discover, e o nixpkgs, um dos maiores repositórios do mundo, com mais de 140 mil pacotes. Você não fica preso ao que existe nos repositórios do Alpine.": "Alpine's weak spot on the desktop has always been the lack of applications. Alpinora solves it with two sources: Flatpak, with the Discover store, and nixpkgs, one of the largest repositories in the world, with over 140 thousand packages. You are not limited to what exists in the Alpine repositories.",
+      "O ponto fraco do Alpine no desktop sempre foi a falta de aplicativos. A Ibex resolve isso com duas fontes: o Flatpak, com a loja Discover, e o nixpkgs, um dos maiores repositórios do mundo, com mais de 140 mil pacotes. Você não fica preso ao que existe nos repositórios do Alpine.": "Alpine's weak spot on the desktop has always been the lack of applications. Ibex solves it with two sources: Flatpak, with the Discover store, and nixpkgs, one of the largest repositories in the world, with over 140 thousand packages. You are not limited to what exists in the Alpine repositories.",
       "O assistente ASAP": "The ASAP assistant",
       "Desenvolvimento": "Development",
       "A ISO e as ferramentas estão em desenvolvimento, ainda sem lançamento público. O código da distribuição fica no GitHub, e as novidades aparecem na página de notícias e no changelog.": "The ISO and tools are in development, with no public release yet. The distribution's code lives on GitHub, and news appears on the news page and in the changelog.",
       "Alternar tema": "Toggle theme",
-      "Terminal da Alpinora": "Alpinora terminal",
+      "Terminal da Ibex": "Ibex terminal",
       "Aurora boreal verde sobre pico nevado, céu noturno": "Green aurora borealis over a snowy peak, night sky",
       "Sol âmbar nascendo entre cordilheiras em tons de verde-petróleo": "Amber sun rising between teal mountain ranges",
       "Curvas de nível topográficas formando um pico, linhas verdes sobre fundo escuro": "Topographic contour lines forming a peak, green lines on a dark background",
@@ -92,30 +92,30 @@
     es: {
       "Início": "Inicio",
       "Notícias": "Noticias",
-      "Notícias — Alpinora Linux": "Noticias — Alpinora Linux",
-      "Changelog — Alpinora Linux": "Registro de cambios — Alpinora Linux",
-      "Download — Alpinora Linux": "Descarga — Alpinora Linux",
-      "Alpinora Linux — o Alpine, pronto para o desktop": "Alpinora Linux — Alpine, listo para el escritorio",
+      "Notícias — Ibex Linux": "Noticias — Ibex Linux",
+      "Changelog — Ibex Linux": "Registro de cambios — Ibex Linux",
+      "Download — Ibex Linux": "Descarga — Ibex Linux",
+      "Ibex Linux — o Alpine, pronto para o desktop": "Ibex Linux — Alpine, listo para el escritorio",
       "Status da ISO: Alpha": "Estado de la ISO: Alpha",
       "Para quem": "Para quien",
       "estuda": "estudia",
       "Conhecer o Alpine": "Conocer Alpine",
       
-      "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
-        "Alpine es conocido por funcionar en servidores y routers: ligero, estable, directo al grano. Alpinora lleva esa base a tu computadora, con un instalador que deja todo funcionando — escritorio, audio, red, Bluetooth y aplicaciones, sin dolores de cabeza.",
+      "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Ibex traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
+        "Alpine es conocido por funcionar en servidores y routers: ligero, estable, directo al grano. Ibex lleva esa base a tu computadora, con un instalador que deja todo funcionando — escritorio, audio, red, Bluetooth y aplicaciones, sin dolores de cabeza.",
       "Os aplicativos vêm do Flatpak e do nixpkgs, então você não fica preso ao que existe nos repositórios do Alpine.":
         "Las aplicaciones vienen de Flatpak y nixpkgs, así no quedas limitado a lo que existe en los repositorios de Alpine.",
       "Ver os wallpapers": "Ver los fondos de pantalla",
       "Código-fonte": "Código fuente",
       "A distribuição": "La distribución",
-      "A Alpinora Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.":
-        "Alpinora Linux es la base ligera y estable de Alpine con un instalador que deja todo el escritorio funcionando — KDE Plasma, audio, red y Bluetooth, sin montar pieza por pieza.",
+      "A Ibex Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.":
+        "Ibex Linux es la base ligera y estable de Alpine con un instalador que deja todo el escritorio funcionando — KDE Plasma, audio, red y Bluetooth, sin montar pieza por pieza.",
       "Acompanhar o lançamento →": "Seguir el lanzamiento →",
       "O assistente": "El asistente",
       "O ASAP verifica o estado do sistema e te orienta nas pequenas coisas do dia a dia, como usar o Nix e o Flatpak. Ele não muda nada sozinho: quem manda é você.":
         "ASAP verifica el estado de tu sistema y te orienta en las pequeñas cosas del día a día, como usar Nix y Flatpak. No cambia nada por sí solo: tú mandas.",
       "Ver o código →": "Ver el código →",
-      "Por que a Alpinora": "Por qué Alpinora",
+      "Por que a Ibex": "Por qué Ibex",
       "Leve": "Ligera",
       "A base do Alpine, conhecida em servidores e roteadores, consome pouco e responde rápido — agora no seu desktop.":
         "La base de Alpine, conocida en servidores y routers, consume poco y responde rápido — ahora en tu escritorio.",
@@ -128,7 +128,7 @@
       "140 mil+": "140 mil+",
       "pacotes no nixpkgs, além de todo o catálogo Flatpak — aplicativo não vai faltar.":
         "paquetes en nixpkgs, además de todo el catálogo Flatpak — no te faltarán aplicaciones.",
-      "alpinora — terminal": "alpinora — terminal",
+      "ibex — terminal": "ibex — terminal",
       "O que já vem pronto": "Lo que ya viene listo",
       "Desktop KDE Plasma": "Escritorio KDE Plasma",
       "Configurado e pronto para usar": "Configurado y listo para usar",
@@ -141,37 +141,37 @@
       "Aplicativos": "Aplicaciones",
       "Flatpak com a Discover, e Nix para o nixpkgs": "Flatpak con Discover, y Nix para nixpkgs",
       "Verifica o sistema e te orienta no dia a dia": "Verifica tu sistema y te orienta en el día a día",
-      "Alpinora Linux — baseado no Alpine Linux.": "Alpinora Linux — basado en Alpine Linux.",
-      "Novidades do desenvolvimento da Alpinora.": "Novedades del desarrollo de Alpinora.",
+      "Ibex Linux — baseado no Alpine Linux.": "Ibex Linux — basado en Alpine Linux.",
+      "Novidades do desenvolvimento da Ibex.": "Novedades del desarrollo de Ibex.",
       "Nenhuma notícia ainda.": "Aún no hay noticias.",
       "A ISO e as ferramentas estão em desenvolvimento. Quando houver algo para anunciar, aparece aqui.":
         "La ISO y las herramientas están en desarrollo. Cuando haya algo que anunciar, aparecerá aquí.",
-      "O que mudou em cada versão da Alpinora.": "Qué cambió en cada versión de Alpinora.",
+      "O que mudou em cada versão da Ibex.": "Qué cambió en cada versión de Ibex.",
       "Nenhuma versão publicada ainda.": "Aún no hay versiones publicadas.",
       "A primeira ISO está em desenvolvimento. As mudanças de cada versão vão ser registradas aqui.":
         "La primera ISO está en desarrollo. Los cambios de cada versión se registrarán aquí.",
-      "Papéis de parede da Alpinora, em 2560×1440. Clique para baixar.":
-        "Fondos de pantalla de Alpinora, en 2560×1440. Haz clic para descargar.",
+      "Papéis de parede da Ibex, em 2560×1440. Clique para baixar.":
+        "Fondos de pantalla de Ibex, en 2560×1440. Haz clic para descargar.",
       "Amanhecer": "Amanecer",
       "Curvas de nível": "Curvas de nivel",
-      "A ISO da Alpinora, quando estiver pronta.": "La ISO de Alpinora, cuando esté lista.",
+      "A ISO da Ibex, quando estiver pronta.": "La ISO de Ibex, cuando esté lista.",
       "Ainda não há ISO para baixar.": "Aún no hay ISO para descargar.",
       "A ISO e o instalador estão em desenvolvimento. Quando a primeira versão for publicada, o link e o checksum aparecem aqui.":
         "La ISO y el instalador están en desarrollo. Cuando se publique la primera versión, el enlace y el checksum aparecerán aquí.",
-      "Alpinora Linux. Para todos, inclusive você.": "Alpinora Linux. Para todos, incluido tú.",
+      "Ibex Linux. Para todos, inclusive você.": "Ibex Linux. Para todos, incluido tú.",
       "Documentação": "Documentación",
-      "Documentação — Alpinora Linux": "Documentación — Alpinora Linux",
-      "Conheça o projeto: o que é a Alpinora, como ela funciona e o que vem por aí. Esta página cresce junto com a distribuição.": "Conoce el proyecto: qué es Alpinora, cómo funciona y qué viene después. Esta página crece junto con la distribución.",
-      "O que é a Alpinora": "Qué es Alpinora",
-      "A Alpinora Linux é uma distribuição baseada no Alpine Linux. O Alpine é conhecido por rodar em servidores e roteadores: leve, estável e direto ao ponto. A Alpinora traz essa base para o desktop, com um instalador que já deixa tudo funcionando — sem montar o sistema peça por peça.": "Alpinora Linux es una distribución basada en Alpine Linux. Alpine es conocido por funcionar en servidores y routers: ligero, estable y directo al grano. Alpinora lleva esa base al escritorio, con un instalador que deja todo funcionando — sin montar el sistema pieza por pieza.",
+      "Documentação — Ibex Linux": "Documentación — Ibex Linux",
+      "Conheça o projeto: o que é a Ibex, como ela funciona e o que vem por aí. Esta página cresce junto com a distribuição.": "Conoce el proyecto: qué es Ibex, cómo funciona y qué viene después. Esta página crece junto con la distribución.",
+      "O que é a Ibex": "Qué es Ibex",
+      "A Ibex Linux é uma distribuição baseada no Alpine Linux. O Alpine é conhecido por rodar em servidores e roteadores: leve, estável e direto ao ponto. A Ibex traz essa base para o desktop, com um instalador que já deixa tudo funcionando — sem montar o sistema peça por peça.": "Ibex Linux es una distribución basada en Alpine Linux. Alpine es conocido por funcionar en servidores y routers: ligero, estable y directo al grano. Ibex lleva esa base al escritorio, con un instalador que deja todo funcionando — sin montar el sistema pieza por pieza.",
       "Instalação": "Instalación",
       "A ISO e o instalador estão em desenvolvimento. A ideia é simples: você instala e o desktop já vem pronto — KDE Plasma, áudio com PipeWire, rede com NetworkManager e Bluetooth funcionando de fábrica. Quando a primeira versão for publicada, o passo a passo completo aparece aqui.": "La ISO y el instalador están en desarrollo. La idea es simple: lo instalas y el escritorio ya viene listo — KDE Plasma, audio con PipeWire, red con NetworkManager y Bluetooth funcionando de fábrica. Cuando se publique la primera versión, el paso a paso completo aparecerá aquí.",
-      "O ponto fraco do Alpine no desktop sempre foi a falta de aplicativos. A Alpinora resolve isso com duas fontes: o Flatpak, com a loja Discover, e o nixpkgs, um dos maiores repositórios do mundo, com mais de 140 mil pacotes. Você não fica preso ao que existe nos repositórios do Alpine.": "El punto débil de Alpine en el escritorio siempre fue la falta de aplicaciones. Alpinora lo resuelve con dos fuentes: Flatpak, con la tienda Discover, y nixpkgs, uno de los repositorios más grandes del mundo, con más de 140 mil paquetes. No quedas limitado a lo que existe en los repositorios de Alpine.",
+      "O ponto fraco do Alpine no desktop sempre foi a falta de aplicativos. A Ibex resolve isso com duas fontes: o Flatpak, com a loja Discover, e o nixpkgs, um dos maiores repositórios do mundo, com mais de 140 mil pacotes. Você não fica preso ao que existe nos repositórios do Alpine.": "El punto débil de Alpine en el escritorio siempre fue la falta de aplicaciones. Ibex lo resuelve con dos fuentes: Flatpak, con la tienda Discover, y nixpkgs, uno de los repositorios más grandes del mundo, con más de 140 mil paquetes. No quedas limitado a lo que existe en los repositorios de Alpine.",
       "O assistente ASAP": "El asistente ASAP",
       "Desenvolvimento": "Desarrollo",
       "A ISO e as ferramentas estão em desenvolvimento, ainda sem lançamento público. O código da distribuição fica no GitHub, e as novidades aparecem na página de notícias e no changelog.": "La ISO y las herramientas están en desarrollo, aún sin lanzamiento público. El código de la distribución está en GitHub, y las novedades aparecen en la página de noticias y en el registro de cambios.",
       "Alternar tema": "Cambiar tema",
-      "Terminal da Alpinora": "Terminal de Alpinora",
+      "Terminal da Ibex": "Terminal de Ibex",
       "Aurora boreal verde sobre pico nevado, céu noturno": "Aurora boreal verde sobre un pico nevado, cielo nocturno",
       "Sol âmbar nascendo entre cordilheiras em tons de verde-petróleo": "Sol ámbar saliendo entre cordilleras en tonos verde azulado",
       "Curvas de nível topográficas formando um pico, linhas verdes sobre fundo escuro": "Curvas de nivel topográficas formando un pico, líneas verdes sobre fondo oscuro",
