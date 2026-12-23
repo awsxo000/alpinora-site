@@ -525,3 +525,6 @@ footer img { border-radius: 7px; }
 .desktop-icone.ativo { background: #2bbfa5; }
 .desktop-relogio { margin-left: auto; color: #e3f2ee; font-size: .85rem; font-variant-numeric: tabular-nums; }
 @media (prefers-reduced-motion: reduce) { .desktop-janela { animation: none; } }
+
+/* Por que o Ibex: linha reta no topo, sem arredondar */
+.tres article { border-radius: 0 !important; }
