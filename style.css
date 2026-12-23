@@ -592,3 +592,19 @@ nav { align-items: center; }
 .faq summary::after { content: "+"; float: right; color: var(--brand); font-weight: 800; }
 .faq details[open] summary::after { content: "−"; }
 .faq details p { color: var(--muted); margin: 12px 0 4px; }
+
+/* Faixa animada Feito com */
+.feito-com { flex-direction: column; gap: 12px; overflow: hidden; }
+.faixa {
+  width: 100%; overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.faixa-trilho {
+  display: flex; align-items: center; gap: 34px; width: max-content;
+  animation: faixa-anda 22s linear infinite;
+}
+.faixa-trilho i { font-style: normal; color: var(--brand); font-size: .6rem; }
+.faixa:hover .faixa-trilho { animation-play-state: paused; }
+@keyframes faixa-anda { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .faixa-trilho { animation: none; } }
