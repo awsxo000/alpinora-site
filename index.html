@@ -171,11 +171,19 @@
   if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   var palavras = ["pronto", "leve", "estável", "completo"];
   var i = 0;
+  var ctx = document.createElement("canvas").getContext("2d");
+  function largura(palavra) {
+    var estilo = getComputedStyle(el);
+    ctx.font = estilo.fontWeight + " " + estilo.fontSize + " " + estilo.fontFamily;
+    return Math.ceil(ctx.measureText(palavra).width) + 2;
+  }
+  el.style.width = largura(palavras[0]) + "px";
   setInterval(function () {
     el.classList.add("troca");
     setTimeout(function () {
       i = (i + 1) % palavras.length;
       el.textContent = palavras[i];
+      el.style.width = largura(palavras[i]) + "px";
       el.classList.remove("troca");
     }, 320);
   }, 2600);
