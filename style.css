@@ -344,3 +344,18 @@ footer img { border-radius: 7px; }
   font-size: 1.05rem; font-weight: 600; color: var(--muted);
   margin: -14px 0 26px; letter-spacing: .01em;
 }
+
+/* Primeira tela cheia: hero ocupa a tela e termina nos botões */
+.hero {
+  min-height: calc(100svh - 67px);
+  box-sizing: border-box;
+  align-content: center;
+  padding-top: 24px; padding-bottom: 32px;
+}
+@media (max-width: 720px) {
+  .hero { min-height: calc(100svh - 61px); padding-top: 16px; padding-bottom: 24px; }
+  .hero h1 { font-size: 2.5rem; margin: 12px 0 4px; }
+  .hero .tagline { font-size: 1.2rem; margin-bottom: 20px; }
+  .slogan { margin: -10px 0 18px; font-size: 1rem; }
+  .hero p { font-size: 1rem; margin-bottom: 12px; }
+}
