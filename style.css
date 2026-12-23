@@ -119,3 +119,72 @@ footer a { color: var(--muted); }
   padding: 6px; display: inline-flex; align-items: center;
 }
 .tema:hover { color: var(--ink); border-color: var(--brand); }
+
+/* Apresentação animada */
+.hero {
+  display: grid; grid-template-columns: 1.25fr .75fr; gap: 40px; align-items: center;
+  padding: 72px 0 64px; position: relative;
+}
+@media (max-width: 720px) { .hero { grid-template-columns: 1fr; padding-top: 48px; } }
+.hero-texto > * { animation: surgir .7s ease both; }
+.hero-texto > *:nth-child(2) { animation-delay: .08s; }
+.hero-texto > *:nth-child(3) { animation-delay: .16s; }
+.hero-texto > *:nth-child(4) { animation-delay: .24s; }
+.hero-texto > *:nth-child(5) { animation-delay: .32s; }
+.hero-texto > *:nth-child(6) { animation-delay: .4s; }
+@keyframes surgir { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+.hero h1 { font-size: 3.1rem; margin: 18px 0 6px; }
+.hero .tagline {
+  background: linear-gradient(90deg, var(--brand-strong), var(--brand), #a3d635, var(--brand-strong));
+  background-size: 220% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: surgir .7s ease .16s both, brilho 6s linear infinite;
+}
+@keyframes brilho { to { background-position: 220% 0; } }
+.status .ponto {
+  display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+  background: var(--brand); margin-right: 8px; vertical-align: 1px;
+  animation: pulsar 2s ease-in-out infinite;
+}
+@keyframes pulsar { 0%,100% { box-shadow: 0 0 0 0 rgba(15,123,108,.45); } 50% { box-shadow: 0 0 0 7px rgba(15,123,108,0); } }
+.acoes { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+.botao {
+  background: var(--brand); color: #fff; text-decoration: none; font-weight: 600;
+  padding: 11px 22px; border-radius: 999px; border: 1px solid var(--brand);
+  transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.botao:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15,123,108,.28); }
+.botao.fantasma { background: transparent; color: var(--brand-strong); }
+.botao.fantasma:hover { background: var(--brand-soft); box-shadow: none; }
+.hero-arte { position: relative; display: grid; place-items: center; min-height: 300px; }
+.hero-arte .logo {
+  width: min(280px, 72vw); height: auto; position: relative; z-index: 1;
+  animation: flutuar 5s ease-in-out infinite;
+  filter: drop-shadow(0 24px 32px rgba(11,20,18,.22));
+}
+@keyframes flutuar { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-14px) rotate(1deg); } }
+.aurora { position: absolute; border-radius: 50%; filter: blur(46px); opacity: .55; }
+.aurora.a1 { width: 240px; height: 240px; background: #2bbfa5; top: 0; left: 6%; animation: deriva 9s ease-in-out infinite alternate; }
+.aurora.a2 { width: 190px; height: 190px; background: #a3d635; bottom: 0; right: 4%; animation: deriva 11s ease-in-out infinite alternate-reverse; }
+.aurora.a3 { width: 150px; height: 150px; background: #0f7b6c; top: 38%; right: 22%; animation: deriva 13s ease-in-out infinite alternate; }
+@keyframes deriva { from { transform: translate(0,0) scale(1); } to { transform: translate(26px,-20px) scale(1.12); } }
+.pronto { border-top: none; padding: 8px 0 64px; }
+.cartoes {
+  list-style: none; padding: 0; margin: 18px 0 0;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+}
+@media (max-width: 720px) { .cartoes { grid-template-columns: 1fr; } }
+.cartoes li {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 18px; margin: 0; animation: surgir .7s ease both;
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.cartoes li:nth-child(2) { animation-delay: .07s; } .cartoes li:nth-child(3) { animation-delay: .14s; }
+.cartoes li:nth-child(4) { animation-delay: .21s; } .cartoes li:nth-child(5) { animation-delay: .28s; }
+.cartoes li:nth-child(6) { animation-delay: .35s; }
+.cartoes li:hover { transform: translateY(-4px); border-color: var(--brand); box-shadow: 0 14px 28px rgba(11,20,18,.10); }
+.cartoes strong { display: block; margin-bottom: 4px; }
+.cartoes span { color: var(--muted); font-size: .93rem; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

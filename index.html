@@ -40,22 +40,31 @@
 
 <main class="wrap">
   <section class="hero">
-    <img class="logo" src="assets/logo-ibex.png" alt="Logo da Alpinora Linux: íbex geométrico verde" data-logo>
-    <h1>Alpinora Linux</h1>
-    <p class="tagline">O Alpine, pronto para o desktop.</p>
-    <p>O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.</p>
-    <p>Os aplicativos vêm do Flatpak e do nixpkgs, então você não fica preso ao que existe nos repositórios do Alpine.</p>
-    <span class="status">ISO e ferramentas em desenvolvimento</span>
+    <div class="hero-texto">
+      <span class="status"><span class="ponto"></span>ISO e ferramentas em desenvolvimento</span>
+      <h1>Alpinora Linux</h1>
+      <p class="tagline">O Alpine, pronto para o desktop.</p>
+      <p>O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.</p>
+      <p>Os aplicativos vêm do Flatpak e do nixpkgs, então você não fica preso ao que existe nos repositórios do Alpine.</p>
+      <div class="acoes">
+        <a class="botao" href="wallpapers.html">Ver os wallpapers</a>
+        <a class="botao fantasma" href="https://github.com/awsxo000/alpinora-linux">Código-fonte</a>
+      </div>
+    </div>
+    <div class="hero-arte" aria-hidden="true">
+      <span class="aurora a1"></span><span class="aurora a2"></span><span class="aurora a3"></span>
+      <img class="logo" src="assets/logo-ibex.png" alt="" data-logo>
+    </div>
   </section>
   <section class="pronto">
     <h2>O que já vem pronto</h2>
-    <ul>
-      <li>Desktop KDE Plasma, configurado</li>
-      <li>Áudio com PipeWire e Bluetooth funcionando</li>
-      <li>Rede com NetworkManager</li>
-      <li>Energia e swap ajustados</li>
-      <li>Flatpak com a loja Discover, e Nix para o nixpkgs</li>
-      <li>O ASAP para verificar o sistema e te orientar no uso do dia a dia</li>
+    <ul class="cartoes">
+      <li><strong>Desktop KDE Plasma</strong><span>Configurado e pronto para usar</span></li>
+      <li><strong>Áudio e Bluetooth</strong><span>PipeWire funcionando de fábrica</span></li>
+      <li><strong>Rede</strong><span>NetworkManager, sem configurar na mão</span></li>
+      <li><strong>Energia e swap</strong><span>Ajustados para o desktop</span></li>
+      <li><strong>Aplicativos</strong><span>Flatpak com a Discover, e Nix para o nixpkgs</span></li>
+      <li><strong>ASAP</strong><span>Verifica o sistema e te orienta no dia a dia</span></li>
     </ul>
   </section>
 </main>
