@@ -68,7 +68,13 @@
       "A ISO da Alpinora, quando estiver pronta.": "The Alpinora ISO, when it is ready.",
       "Ainda não há ISO para baixar.": "There is no ISO to download yet.",
       "A ISO e o instalador estão em desenvolvimento. Quando a primeira versão for publicada, o link e o checksum aparecem aqui.":
-        "The ISO and installer are in development. When the first release is published, the link and checksum will appear here."
+        "The ISO and installer are in development. When the first release is published, the link and checksum will appear here.",
+      "Alternar tema": "Toggle theme",
+      "Terminal da Alpinora": "Alpinora terminal",
+      "Aurora boreal verde sobre pico nevado, céu noturno": "Green aurora borealis over a snowy peak, night sky",
+      "Sol âmbar nascendo entre cordilheiras em tons de verde-petróleo": "Amber sun rising between teal mountain ranges",
+      "Curvas de nível topográficas formando um pico, linhas verdes sobre fundo escuro": "Topographic contour lines forming a peak, green lines on a dark background",
+      "Três ângulos ascendentes em verde sobre fundo claro": "Three ascending green angles on a light background",
     },
     es: {
       "Início": "Inicio",
@@ -137,7 +143,13 @@
       "A ISO da Alpinora, quando estiver pronta.": "La ISO de Alpinora, cuando esté lista.",
       "Ainda não há ISO para baixar.": "Aún no hay ISO para descargar.",
       "A ISO e o instalador estão em desenvolvimento. Quando a primeira versão for publicada, o link e o checksum aparecem aqui.":
-        "La ISO y el instalador están en desarrollo. Cuando se publique la primera versión, el enlace y el checksum aparecerán aquí."
+        "La ISO y el instalador están en desarrollo. Cuando se publique la primera versión, el enlace y el checksum aparecerán aquí.",
+      "Alternar tema": "Cambiar tema",
+      "Terminal da Alpinora": "Terminal de Alpinora",
+      "Aurora boreal verde sobre pico nevado, céu noturno": "Aurora boreal verde sobre un pico nevado, cielo nocturno",
+      "Sol âmbar nascendo entre cordilheiras em tons de verde-petróleo": "Sol ámbar saliendo entre cordilleras en tonos verde azulado",
+      "Curvas de nível topográficas formando um pico, linhas verdes sobre fundo escuro": "Curvas de nivel topográficas formando un pico, líneas verdes sobre fondo oscuro",
+      "Três ângulos ascendentes em verde sobre fundo claro": "Tres ángulos ascendentes en verde sobre fondo claro"
     }
   };
 
@@ -154,6 +166,15 @@
       var chave = original.trim();
       if (mapa[chave]) no.nodeValue = original.replace(chave, mapa[chave]);
       else no.nodeValue = original;
+    });
+    document.querySelectorAll("[alt], [aria-label], [title]").forEach(function (el) {
+      ["alt", "aria-label", "title"].forEach(function (attr) {
+        if (!el.hasAttribute(attr)) return;
+        var chaveAttr = "data-orig-" + attr;
+        if (!el.hasAttribute(chaveAttr)) el.setAttribute(chaveAttr, el.getAttribute(attr));
+        var orig = el.getAttribute(chaveAttr);
+        el.setAttribute(attr, mapa[orig] || orig);
+      });
     });
     if (!originais.has(document)) originais.set(document, document.title);
     var titulo = originais.get(document);
