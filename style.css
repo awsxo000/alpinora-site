@@ -567,3 +567,28 @@ footer img { border-radius: 7px; }
   display: grid; place-items: center; align-self: center; cursor: pointer;
 }
 nav { align-items: center; }
+
+/* Pacote AlmaLinux: hero 2 colunas, feito com, FAQ */
+@media (min-width: 901px) {
+  .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+  .hero .centro { margin: 0; padding: 0; }
+  .hero .desktop { width: 100%; }
+}
+@media (max-width: 900px) { .hero .centro { margin-top: 36px; } }
+.feito-com {
+  display: flex; flex-wrap: wrap; gap: 14px 34px; align-items: center; justify-content: center;
+  padding: 26px 0 6px; color: var(--muted);
+}
+.feito-com span { font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; }
+.feito-com strong { color: var(--ink); opacity: .75; font-size: 1.02rem; }
+.faq { max-width: 760px; margin: 0 auto; padding: 30px 0 54px; }
+.faq h2 { text-align: center; }
+.faq details {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 14px !important; padding: 16px 20px; margin-bottom: 12px;
+}
+.faq summary { font-weight: 700; cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; float: right; color: var(--brand); font-weight: 800; }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { color: var(--muted); margin: 12px 0 4px; }
