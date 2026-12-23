@@ -303,3 +303,29 @@ footer img { border-radius: 7px; }
   .tema { flex: none; }
   .idioma { flex: none; }
 }
+
+/* Menu hambúrguer (só no celular) */
+.menu-btn { display: none; }
+.menu-painel { display: none; }
+@media (max-width: 640px) {
+  nav { overflow: visible; }
+  nav a { display: none; }
+  .menu-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 36px; height: 36px; flex: none; cursor: pointer;
+    background: transparent; border: none; color: var(--muted); padding: 0;
+  }
+  .menu-painel.aberto {
+    display: flex; flex-direction: column;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    padding: 6px 20px 12px;
+  }
+  :root[data-theme="dark"] .menu-painel.aberto { background: var(--bg); }
+  .menu-painel a {
+    color: var(--ink); text-decoration: none; font-size: 1rem;
+    padding: 11px 0; border-bottom: 1px solid var(--border);
+  }
+  .menu-painel a:last-child { border-bottom: none; }
+  .menu-painel a[aria-current="page"] { color: var(--brand); font-weight: 600; }
+}

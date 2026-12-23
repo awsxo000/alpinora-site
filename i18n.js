@@ -192,5 +192,22 @@
       location.reload();
     });
     aplicar(window.alpinoraIdioma());
+    // Menu hambúrguer no celular
+    var nav = document.querySelector("header nav");
+    var wrap = document.querySelector("header .wrap");
+    if (nav && wrap) {
+      var btn = document.createElement("button");
+      btn.className = "menu-btn";
+      btn.setAttribute("aria-label", "Menu");
+      btn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+      var painel = document.createElement("div");
+      painel.className = "menu-painel";
+      nav.querySelectorAll("a").forEach(function (a) { painel.appendChild(a.cloneNode(true)); });
+      wrap.appendChild(btn);
+      document.querySelector("header").appendChild(painel);
+      btn.addEventListener("click", function () {
+        painel.classList.toggle("aberto");
+      });
+    }
   });
 })();
