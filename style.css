@@ -1,6 +1,7 @@
 /* Alpinora Linux — folha de estilos compartilhada
-   Cores herdadas da identidade do ASAP. */
+   Tema claro como padrão. Cores herdadas da identidade do ASAP. */
 :root {
+  color-scheme: light;
   --brand: #0f7b6c;
   --brand-strong: #0a5f53;
   --brand-soft: #e3f2ee;
@@ -9,36 +10,27 @@
   --bg: #f3f5f3;
   --surface: #ffffff;
   --border: #e1e6e2;
-  --dark: #0b1412;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --brand: #2bbfa5;
-    --brand-strong: #2bbfa5;
-    --brand-soft: #14302a;
-    --ink: #e8f0ec;
-    --muted: #9db3aa;
-    --bg: #0d1412;
-    --surface: #131c19;
-    --border: #22302b;
-    --dark: #0b1412;
-  }
+  --shadow: 0 1px 2px rgba(15, 24, 20, .05), 0 8px 24px rgba(15, 24, 20, .06);
 }
 * { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
   font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
   line-height: 1.6;
+  overflow-x: hidden;
 }
+img { max-width: 100%; }
 a { color: var(--brand-strong); }
 .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
 
 /* Cabeçalho */
 header {
-  background: var(--dark);
-  color: #e8f0ec;
+  background: var(--surface);
+  color: var(--ink);
+  border-bottom: 1px solid var(--border);
 }
 header .wrap {
   display: flex; align-items: center; gap: 28px;
@@ -46,12 +38,12 @@ header .wrap {
 }
 .brand {
   display: flex; align-items: center; gap: 10px;
-  color: #fff; text-decoration: none; font-weight: 700; font-size: 1.05rem;
+  color: var(--ink); text-decoration: none; font-weight: 700; font-size: 1.05rem;
 }
 .brand img { width: 36px; height: 36px; object-fit: contain; }
 nav { display: flex; gap: 20px; flex-wrap: wrap; margin-left: auto; }
-nav a { color: #c9d8d1; text-decoration: none; font-size: .95rem; }
-nav a:hover, nav a[aria-current="page"] { color: #fff; }
+nav a { color: var(--muted); text-decoration: none; font-size: .95rem; }
+nav a:hover, nav a[aria-current="page"] { color: var(--brand-strong); }
 nav a[aria-current="page"] { border-bottom: 2px solid var(--brand); padding-bottom: 2px; }
 
 /* Página inicial */
@@ -77,7 +69,8 @@ main.page h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: -0.01em; }
 main.page .lead { color: var(--muted); margin: 0 0 32px; }
 .vazio {
   border: 1px dashed var(--border); border-radius: 12px;
-  background: var(--surface); padding: 36px 28px; text-align: center; color: var(--muted);
+  background: var(--surface); box-shadow: var(--shadow);
+  padding: 36px 28px; text-align: center; color: var(--muted);
 }
 .vazio strong { color: var(--ink); display: block; font-size: 1.05rem; margin-bottom: 6px; }
 
@@ -100,14 +93,39 @@ footer a { color: var(--muted); }
 
 /* Wallpapers */
 .galeria { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-@media (max-width: 640px) { .galeria { grid-template-columns: 1fr; } }
 .papel { margin: 0; }
 .papel img {
   width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block;
-  border: 1px solid var(--border); border-radius: 12px;
+  border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow);
 }
 .papel figcaption {
   display: flex; justify-content: space-between; align-items: baseline;
   padding: 10px 2px 0; font-size: .95rem;
 }
 .papel .res { color: var(--muted); font-family: "JetBrains Mono", ui-monospace, monospace; font-size: .8rem; }
+
+/* Celular */
+@media (max-width: 640px) {
+  .wrap { padding: 0 18px; }
+  header .wrap { gap: 10px 18px; padding-top: 12px; padding-bottom: 8px; }
+  .brand { font-size: 1rem; }
+  .brand img { width: 32px; height: 32px; }
+  nav { margin-left: 0; width: 100%; gap: 2px 18px; }
+  nav a { padding: 8px 0; font-size: .95rem; }
+  .hero { padding: 44px 0 36px; }
+  .hero img.logo { width: 84px; height: 84px; }
+  .hero h1 { font-size: 2rem; margin-top: 14px; }
+  .hero .tagline { font-size: 1.15rem; margin-bottom: 20px; }
+  .hero p { font-size: 1rem; }
+  .pronto { padding-top: 28px; }
+  main.page { padding: 32px 0 48px; }
+  main.page h1 { font-size: 1.6rem; }
+  main.page .lead { margin-bottom: 24px; }
+  .vazio { padding: 28px 20px; }
+  .galeria { grid-template-columns: 1fr; gap: 18px; }
+  footer .wrap { gap: 10px 16px; }
+}
+@media (max-width: 380px) {
+  .hero h1 { font-size: 1.8rem; }
+  nav { gap: 2px 14px; }
+}
