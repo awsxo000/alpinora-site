@@ -608,3 +608,9 @@ nav { align-items: center; }
 .faixa:hover .faixa-trilho { animation-play-state: paused; }
 @keyframes faixa-anda { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .faixa-trilho { animation: none; } }
+
+/* Faixa com logos */
+.faixa-item { display: inline-flex; align-items: center; gap: 10px; }
+.faixa-item img { width: 26px; height: 26px; object-fit: contain; }
+.faixa-item strong { font-size: 1.05rem; white-space: nowrap; }
+:root[data-theme="dark"] .faixa-item img { filter: brightness(1.25); }
