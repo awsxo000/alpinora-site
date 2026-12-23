@@ -52,10 +52,11 @@
       </div>
     </div>
   </section>
-  <section class="mascote" aria-label="Mascote da Alpinora">
-    <span class="aurora a1"></span><span class="aurora a2"></span><span class="aurora a3"></span>
-    <img src="assets/mascote-ibex.webp" alt="Mascote da Alpinora: íbex de pelúcia com chifres verdes e colete">
-    <span class="sombra"></span>
+  <section class="centro" aria-label="Terminal da Alpinora">
+    <div class="terminal">
+      <div class="terminal-barra"><span></span><span></span><span></span><em>alpinora — terminal</em></div>
+      <pre id="terminal-texto" aria-hidden="true"></pre>
+    </div>
   </section>
   <section class="pronto">
     <h2>O que já vem pronto</h2>
@@ -91,6 +92,53 @@
   btn.addEventListener("click", function () {
     aplicar(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
   });
+})();
+</script>
+<script>
+(function () {
+  var el = document.getElementById("terminal-texto");
+  if (!el) return;
+  var linhas = [
+    { tipo: "cmd", texto: "alpinora instalar" },
+    { tipo: "ok", texto: "KDE Plasma pronto" },
+    { tipo: "ok", texto: "PipeWire + Bluetooth funcionando" },
+    { tipo: "ok", texto: "Flatpak e nixpkgs disponíveis" },
+    { tipo: "cmd", texto: "asap verificar" },
+    { tipo: "ok", texto: "Sistema saudável. Bom desktop!" }
+  ];
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    el.textContent = linhas.map(function (l) { return (l.tipo === "cmd" ? "$ " : "✓ ") + l.texto; }).join("\n");
+    return;
+  }
+  function espera(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  async function rodar() {
+    while (true) {
+      el.innerHTML = "";
+      for (var i = 0; i < linhas.length; i++) {
+        var l = linhas[i];
+        var span = document.createElement("span");
+        span.className = l.tipo;
+        el.appendChild(span);
+        if (l.tipo === "cmd") {
+          span.textContent = "$ ";
+          for (var c = 0; c < l.texto.length; c++) {
+            span.textContent += l.texto[c];
+            await espera(55);
+          }
+          await espera(420);
+        } else {
+          span.textContent = "✓ " + l.texto;
+          await espera(480);
+        }
+        el.appendChild(document.createTextNode("\n"));
+      }
+      var cursor = document.createElement("span");
+      cursor.className = "cursor"; cursor.textContent = "$ ▊";
+      el.appendChild(cursor);
+      await espera(4200);
+    }
+  }
+  rodar();
 })();
 </script>
 </body>
