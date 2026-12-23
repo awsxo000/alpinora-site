@@ -396,3 +396,27 @@ footer img { border-radius: 7px; }
 @media (max-width: 720px) {
   .hero .tagline { font-size: min(1.85rem, 7.6vw); }
 }
+
+/* Sem sublinhado na frase dinâmica */
+.gira::after { content: none; }
+
+/* Moldura em volta do site inteiro */
+body::before {
+  content: ""; position: fixed; inset: 8px; z-index: 60;
+  border: 2px solid var(--brand); border-radius: 20px;
+  pointer-events: none; opacity: .55;
+}
+@media (max-width: 640px) { body::before { inset: 5px; border-radius: 16px; } }
+
+/* Adesivos do íbex */
+.produtos, .pacotes, .pronto { position: relative; }
+.adesivo {
+  position: absolute; width: 64px; height: 64px; object-fit: contain;
+  border: 2px solid var(--brand); border-radius: 14px; padding: 4px;
+  background: var(--surface); box-shadow: 0 6px 18px rgba(15,24,20,.14);
+  pointer-events: none; z-index: 2;
+}
+.adesivo-a { top: -26px; right: 6px; transform: rotate(8deg); }
+.adesivo-b { top: -20px; left: 6px; transform: rotate(-9deg); }
+.adesivo-c { top: -24px; right: 14px; transform: rotate(-6deg); width: 54px; height: 54px; }
+@media (max-width: 640px) { .adesivo { width: 48px; height: 48px; } .adesivo-c { width: 42px; height: 42px; } }
