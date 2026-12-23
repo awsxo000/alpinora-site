@@ -291,3 +291,15 @@ footer img { border-radius: 7px; }
 }
 .idioma:hover { color: var(--ink); opacity: 1; }
 .idioma option { color: #0f1814; }
+
+/* Cabeçalho compacto no celular: uma linha só, sem quebrar */
+@media (max-width: 640px) {
+  header .wrap { flex-wrap: nowrap; gap: 10px; padding-top: 10px; padding-bottom: 10px; }
+  .brand { font-size: 1rem; gap: 7px; white-space: nowrap; }
+  .brand img { width: 30px; height: 30px; }
+  nav { flex-wrap: nowrap; gap: 12px; overflow-x: auto; scrollbar-width: none; }
+  nav::-webkit-scrollbar { display: none; }
+  nav a { font-size: .85rem; white-space: nowrap; }
+  .tema { flex: none; }
+  .idioma { flex: none; }
+}
