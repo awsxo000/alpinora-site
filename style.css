@@ -627,3 +627,6 @@ nav { align-items: center; }
 @media (min-width: 901px) {
   .hero { min-height: calc(100svh - 57px - 118px); }
 }
+.desktop-janela { width: 52%; }
+.desktop-ok { font-size: .95rem; white-space: nowrap; }
+.desktop-sub { font-size: .78rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
