@@ -444,3 +444,16 @@ main.wrap {
 .adesivo { width: 52px; height: 52px; }
 .adesivo-c { width: 44px; height: 44px; }
 @media (max-width: 640px) { .adesivo { width: 42px; height: 42px; } .adesivo-c { width: 36px; height: 36px; } }
+
+/* Sem molduras; separadores sutis entre blocos */
+main.wrap { border: none; margin-top: 0; margin-bottom: 0; }
+.brand img, footer img { border: none; background: transparent; padding: 0; }
+.produtos, .recursos, .pacotes, .centro, .pronto {
+  border-top: 1px solid var(--border);
+  position: relative;
+}
+.produtos::before, .recursos::before, .pacotes::before, .centro::before, .pronto::before {
+  content: ""; position: absolute; top: -4px; left: 50%;
+  width: 7px; height: 7px; margin-left: -4px;
+  background: var(--brand); transform: rotate(45deg); border-radius: 1px;
+}
