@@ -2,6 +2,10 @@
 (function () {
   var traducoes = {
     en: {
+      "Novidades do projeto: o que estamos construindo, o que mudou e o que vem por aí no Ibex Linux.": "Project news: what we are building, what changed and what is coming to Ibex Linux.",
+      "Ver notícias →": "See news →",
+      "O registro de cada versão: o que entrou, o que foi corrigido e o que mudou, versão por versão.": "The record of every release: what landed, what was fixed and what changed, version by version.",
+      "Ver changelog →": "See changelog →",
       "Início": "Home",
       "Notícias": "News",
       "Notícias — Ibex Linux": "News — Ibex Linux",
@@ -90,6 +94,10 @@
       "Três ângulos ascendentes em verde sobre fundo claro": "Three ascending green angles on a light background",
     },
     es: {
+      "Novidades do projeto: o que estamos construindo, o que mudou e o que vem por aí no Ibex Linux.": "Novedades del proyecto: lo que estamos construyendo, lo que cambió y lo que viene en Ibex Linux.",
+      "Ver notícias →": "Ver noticias →",
+      "O registro de cada versão: o que entrou, o que foi corrigido e o que mudou, versão por versão.": "El registro de cada versión: lo que entró, lo que se corrigió y lo que cambió, versión por versión.",
+      "Ver changelog →": "Ver changelog →",
       "Início": "Inicio",
       "Notícias": "Noticias",
       "Notícias — Ibex Linux": "Noticias — Ibex Linux",
