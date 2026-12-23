@@ -542,3 +542,6 @@ footer img { border-radius: 7px; }
 .cartoes article:nth-child(3)::after { border-right-color: #a3d635; }
 .produtos article:hover::after, .cartoes article:hover::after { border-width: 0 44px 44px 0; }
 .produtos article::after, .cartoes article::after { transition: border-width .25s ease; }
+
+/* Desktop sempre visível */
+.centro, .desktop { opacity: 1 !important; visibility: visible !important; transform: none !important; }
