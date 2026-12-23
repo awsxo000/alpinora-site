@@ -476,3 +476,6 @@ footer img { border-radius: 7px; }
 /* TODOS os cantos retos */
 * { border-radius: 0 !important; }
 .terminal-barra span, .status .ponto { border-radius: 50% !important; }
+
+/* Tema: só o ícone, sem moldura */
+.tema { border: none !important; background: transparent !important; box-shadow: none !important; }
