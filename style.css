@@ -339,3 +339,8 @@ footer img { border-radius: 7px; }
   .hero { padding-top: 16px; }
   .status { margin-top: 0; }
 }
+
+.slogan {
+  font-size: 1.05rem; font-weight: 600; color: var(--muted);
+  margin: -14px 0 26px; letter-spacing: .01em;
+}
