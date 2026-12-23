@@ -392,3 +392,7 @@ footer img { border-radius: 7px; }
 @media (max-width: 720px) {
   .hero .tagline { font-size: min(1.7rem, 6.1vw); }
 }
+
+@media (max-width: 720px) {
+  .hero .tagline { font-size: min(1.85rem, 7.6vw); }
+}

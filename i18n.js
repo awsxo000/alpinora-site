@@ -9,9 +9,8 @@
       "Download — Alpinora Linux": "Download — Alpinora Linux",
       "Alpinora Linux — o Alpine, pronto para o desktop": "Alpinora Linux — Alpine, ready for the desktop",
       "ISO e ferramentas em desenvolvimento": "ISO and tools in development",
-      "O Alpine,": "Alpine,",
-      "pronto": "ready",
-      "para o desktop.": "for the desktop.",
+      "Para quem": "For those who",
+      "estuda": "studies",
       "Conhecer o Alpine": "Discover Alpine",
       
       "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
@@ -98,9 +97,8 @@
       "Download — Alpinora Linux": "Descarga — Alpinora Linux",
       "Alpinora Linux — o Alpine, pronto para o desktop": "Alpinora Linux — Alpine, listo para el escritorio",
       "ISO e ferramentas em desenvolvimento": "ISO y herramientas en desarrollo",
-      "O Alpine,": "Alpine,",
-      "pronto": "listo",
-      "para o desktop.": "para el escritorio.",
+      "Para quem": "Para quien",
+      "estuda": "estudia",
       "Conhecer o Alpine": "Conocer Alpine",
       
       "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
