@@ -479,3 +479,11 @@ footer img { border-radius: 7px; }
 
 /* Tema: só o ícone, sem moldura */
 .tema { border: none !important; background: transparent !important; box-shadow: none !important; }
+
+/* Mesclagem: logo quadrado pontiagudo, resto arredondado suave */
+.produtos article, .tres article, .cartoes article, .terminal, .vazio, .wall { border-radius: 16px !important; }
+.botao { border-radius: 999px !important; }
+.status { border-radius: 999px !important; }
+.idioma select, .menu-btn { border-radius: 10px !important; }
+.nav-aberta { border-radius: 14px !important; }
+.brand img, footer img { border-radius: 0 !important; }
