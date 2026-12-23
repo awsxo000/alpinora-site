@@ -9,8 +9,10 @@
       "Download — Alpinora Linux": "Download — Alpinora Linux",
       "Alpinora Linux — o Alpine, pronto para o desktop": "Alpinora Linux — Alpine, ready for the desktop",
       "ISO e ferramentas em desenvolvimento": "ISO and tools in development",
-      "Para quem": "For those who",
-      "estuda": "studies",
+      "O Alpine,": "Alpine,",
+      "pronto": "ready",
+      "para o desktop.": "for the desktop.",
+      "Conhecer o Alpine": "Discover Alpine",
       
       "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
         "Alpine is known for running on servers and routers: light, stable, straight to the point. Alpinora brings that base to your computer, with an installer that leaves everything working — desktop, audio, network, Bluetooth and applications, with no headaches.",
@@ -96,8 +98,10 @@
       "Download — Alpinora Linux": "Descarga — Alpinora Linux",
       "Alpinora Linux — o Alpine, pronto para o desktop": "Alpinora Linux — Alpine, listo para el escritorio",
       "ISO e ferramentas em desenvolvimento": "ISO y herramientas en desarrollo",
-      "Para quem": "Para quien",
-      "estuda": "estudia",
+      "O Alpine,": "Alpine,",
+      "pronto": "listo",
+      "para o desktop.": "para el escritorio.",
+      "Conhecer o Alpine": "Conocer Alpine",
       
       "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Alpinora traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
         "Alpine es conocido por funcionar en servidores y routers: ligero, estable, directo al grano. Alpinora lleva esa base a tu computadora, con un instalador que deja todo funcionando — escritorio, audio, red, Bluetooth y aplicaciones, sin dolores de cabeza.",

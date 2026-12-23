@@ -388,3 +388,7 @@ footer img { border-radius: 7px; }
 /* Documentação */
 .doc h2 { font-size: 1.3rem; margin: 36px 0 10px; }
 .doc p { max-width: 44em; margin: 0 0 14px; }
+
+@media (max-width: 720px) {
+  .hero .tagline { font-size: min(1.7rem, 6.1vw); }
+}
