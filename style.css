@@ -285,9 +285,9 @@ footer img { border-radius: 7px; }
 /* Seletor de idioma */
 .idioma {
   background: transparent; color: var(--muted); cursor: pointer;
-  border: 1px solid var(--border); border-radius: 999px;
-  font: inherit; font-size: .82rem; font-weight: 600;
-  height: 36px; padding: 0 8px; margin-left: 6px;
+  border: none; appearance: none; -webkit-appearance: none;
+  font: inherit; font-size: .78rem; font-weight: 500; letter-spacing: .04em;
+  height: 36px; padding: 0 2px; margin-left: 2px; opacity: .75;
 }
-.idioma:hover { color: var(--ink); border-color: var(--brand); }
+.idioma:hover { color: var(--ink); opacity: 1; }
 .idioma option { color: #0f1814; }
