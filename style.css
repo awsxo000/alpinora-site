@@ -439,3 +439,8 @@ main.wrap {
 }
 .adesivo-c { width: 76px; height: 76px; }
 @media (max-width: 640px) { .adesivo { width: 68px; height: 68px; } .adesivo-c { width: 58px; height: 58px; } }
+
+/* Adesivos pequenos */
+.adesivo { width: 52px; height: 52px; }
+.adesivo-c { width: 44px; height: 44px; }
+@media (max-width: 640px) { .adesivo { width: 42px; height: 42px; } .adesivo-c { width: 36px; height: 36px; } }
