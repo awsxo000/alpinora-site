@@ -191,9 +191,9 @@
   var el = document.getElementById("gira");
   if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   var idioma = localStorage.getItem("idioma") || "pt";
-  var palavras = idioma === "en" ? ["studies", "works", "plays", "creates", "is starting out"]
-    : idioma === "es" ? ["estudia", "trabaja", "juega", "crea", "está empezando"]
-    : ["estuda", "trabalha", "joga", "cria", "está começando"];
+  var palavras = idioma === "en" ? ["studies", "works", "plays", "creates", "starts"]
+    : idioma === "es" ? ["estudia", "trabaja", "juega", "crea", "empieza"]
+    : ["estuda", "trabalha", "joga", "cria", "começa"];
   var i = 0;
   var ctx = document.createElement("canvas").getContext("2d");
   function largura(palavra) {
