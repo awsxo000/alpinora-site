@@ -329,3 +329,8 @@ footer img { border-radius: 7px; }
   .menu-painel a:last-child { border-bottom: none; }
   .menu-painel a[aria-current="page"] { color: var(--brand); font-weight: 600; }
 }
+
+@media (max-width: 640px) {
+  .hero { padding-top: 28px; }
+  main.page { padding-top: 28px; }
+}
