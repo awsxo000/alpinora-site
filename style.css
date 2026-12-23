@@ -49,7 +49,7 @@ header .wrap {
   color: var(--ink); text-decoration: none; font-weight: 700; font-size: 1.05rem;
 }
 .brand img { width: 36px; height: 36px; object-fit: contain; }
-nav { display: flex; gap: 20px; flex-wrap: wrap; margin-left: auto; }
+nav { display: flex; gap: 20px; flex-wrap: wrap; margin-left: auto; align-items: center; }
 nav a { color: var(--muted); text-decoration: none; font-size: .95rem; }
 nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
 nav a[aria-current="page"] { border-bottom: 2px solid var(--brand); padding-bottom: 2px; }
@@ -115,10 +115,12 @@ footer a { color: var(--muted); }
 /* Botão de tema */
 .tema {
   background: none; border: 1px solid var(--border); border-radius: 999px;
-  color: var(--muted); cursor: pointer;
-  padding: 6px; display: inline-flex; align-items: center;
+  color: var(--muted); cursor: pointer; flex: none;
+  width: 36px; height: 36px; margin-left: 6px;
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: color .18s ease, border-color .18s ease, transform .18s ease;
 }
-.tema:hover { color: var(--ink); border-color: var(--brand); }
+.tema:hover { color: var(--ink); border-color: var(--brand); transform: rotate(-12deg); }
 
 /* Apresentação animada */
 .hero {
