@@ -2,6 +2,12 @@
 (function () {
   var traducoes = {
     en: {
+      "Três edições, um Ibex": "Three editions, one Ibex",
+      "O mesmo Ibex, com o desktop que combina com você.": "The same Ibex, with the desktop that fits you.",
+      "Completo e personalizável. Pra quem quer ajustar cada detalhe do desktop, com a loja Discover e tudo pronto pra usar.": "Complete and customizable. For those who want to tune every detail of the desktop, with the Discover store and everything ready to use.",
+      "Simples e focado. Um desktop limpo e direto, pra concentrar no que você está fazendo, sem distrações.": "Simple and focused. A clean, straightforward desktop, so you can concentrate on what you're doing, without distractions.",
+      "Familiar e clássico. Menu, barra e janelas do jeito que você já conhece — fácil pra quem está chegando.": "Familiar and classic. Menu, panel and windows the way you already know them — easy for newcomers.",
+      "Em desenvolvimento": "In development",
       "Veja o Ibex": "See Ibex",
       "Desktop pronto, com Nix e Home Manager funcionando": "Ready desktop, with Nix and Home Manager working",
       "Tela de login": "Login screen",
@@ -109,6 +115,12 @@
       "Três ângulos ascendentes em verde sobre fundo claro": "Three ascending green angles on a light background",
     },
     es: {
+      "Três edições, um Ibex": "Tres ediciones, un Ibex",
+      "O mesmo Ibex, com o desktop que combina com você.": "El mismo Ibex, con el escritorio que va contigo.",
+      "Completo e personalizável. Pra quem quer ajustar cada detalhe do desktop, com a loja Discover e tudo pronto pra usar.": "Completo y personalizable. Para quien quiere ajustar cada detalle del escritorio, con la tienda Discover y todo listo para usar.",
+      "Simples e focado. Um desktop limpo e direto, pra concentrar no que você está fazendo, sem distrações.": "Simple y enfocado. Un escritorio limpio y directo, para concentrarte en lo que estás haciendo, sin distracciones.",
+      "Familiar e clássico. Menu, barra e janelas do jeito que você já conhece — fácil pra quem está chegando.": "Familiar y clásico. Menú, barra y ventanas como ya los conoces — fácil para quien está llegando.",
+      "Em desenvolvimento": "En desarrollo",
       "Veja o Ibex": "Mira Ibex",
       "Desktop pronto, com Nix e Home Manager funcionando": "Escritorio listo, con Nix y Home Manager funcionando",
       "Tela de login": "Pantalla de inicio de sesión",
