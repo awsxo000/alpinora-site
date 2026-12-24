@@ -30,7 +30,7 @@
       "Status da ISO: Alpha": "ISO status: Alpha",
       "Para quem": "For those who",
       "estuda": "studies",
-      "Conhecer o Alpine": "Discover Alpine",
+      "Conhecer o Ibex": "Discover Alpine",
       
       "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Ibex traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
         "Alpine is known for running on servers and routers: light, stable, straight to the point. Ibex brings that base to your computer, with an installer that leaves everything working — desktop, audio, network, Bluetooth and applications, with no headaches.",
@@ -137,7 +137,7 @@
       "Status da ISO: Alpha": "Estado de la ISO: Alpha",
       "Para quem": "Para quien",
       "estuda": "estudia",
-      "Conhecer o Alpine": "Conocer Alpine",
+      "Conhecer o Ibex": "Conocer Alpine",
       
       "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Ibex traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
         "Alpine es conocido por funcionar en servidores y routers: ligero, estable, directo al grano. Ibex lleva esa base a tu computadora, con un instalador que deja todo funcionando — escritorio, audio, red, Bluetooth y aplicaciones, sin dolores de cabeza.",
