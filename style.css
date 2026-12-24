@@ -710,3 +710,17 @@ nav { align-items: center; }
   position: relative; left: 50%; transform: translateX(-50%);
 }
 .feito-com > span { transform: translateX(-50%); }
+
+/* Correção layout hero/faixa */
+.hero { overflow: visible; }
+.trio { max-width: 100%; }
+.trio img { min-width: 0; }
+.feito-com {
+  width: auto; max-width: none; left: auto; transform: none;
+  margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw);
+}
+@media (max-width: 900px) {
+  .hero { display: block; }
+  .hero .centro { display: none; }
+  .feito-com { margin-top: 44px; }
+}
