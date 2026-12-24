@@ -644,3 +644,10 @@ nav { align-items: center; }
   width: 100%; display: block; border-radius: 16px !important;
   box-shadow: 0 24px 60px rgba(10,95,83,.35);
 }
+
+/* Rótulo acima da faixa */
+.feito-com { position: relative; margin-top: 44px; }
+.feito-com > span {
+  position: absolute; top: -30px; left: 50%; transform: translateX(-50%);
+  white-space: nowrap;
+}
