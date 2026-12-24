@@ -692,3 +692,9 @@ nav { align-items: center; }
   .hero { padding-top: 16px; padding-bottom: 18px; }
   .hero .feito-com { margin-top: 34px; }
 }
+
+/* Duas imagens; faixa largura total */
+.trio { grid-template-columns: 1.5fr 1fr; }
+.trio-grande { grid-row: auto; }
+.hero .feito-com { width: 100vw; margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw); }
+@media (max-width: 900px) { .hero .feito-com { margin-top: 34px; } }
