@@ -32,14 +32,14 @@
       "estuda": "studies",
       "Conhecer o Ibex": "Discover Ibex",
       
-      "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Ibex traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
+      "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. O Ibex traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
         "Alpine is known for running on servers and routers: light, stable, straight to the point. Ibex brings that base to your computer, with an installer that leaves everything working — desktop, audio, network, Bluetooth and applications, with no headaches.",
       "Os aplicativos vêm do Flatpak e do nixpkgs, então você não fica preso ao que existe nos repositórios do Alpine.":
         "Applications come from Flatpak and nixpkgs, so you are not limited to what exists in the Alpine repositories.",
       "Ver os wallpapers": "See the wallpapers",
       "Código-fonte": "Source code",
       "A distribuição": "The distribution",
-      "A Ibex Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.":
+      "O Ibex Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.":
         "Ibex Linux is Alpine's light, stable base with an installer that leaves the whole desktop working — KDE Plasma, audio, network and Bluetooth, with no piece-by-piece assembly.",
       "Acompanhar o lançamento →": "Follow the release →",
       "O assistente": "The assistant",
@@ -94,7 +94,7 @@
       "Documentação — Ibex Linux": "Documentation — Ibex Linux",
       "Conheça o projeto: o que é a Ibex, como ela funciona e o que vem por aí. Esta página cresce junto com a distribuição.": "Get to know the project: what Ibex is, how it works and what comes next. This page grows along with the distribution.",
       "O que é a Ibex": "What Ibex is",
-      "A Ibex Linux é uma distribuição baseada no Alpine Linux. O Alpine é conhecido por rodar em servidores e roteadores: leve, estável e direto ao ponto. A Ibex traz essa base para o desktop, com um instalador que já deixa tudo funcionando — sem montar o sistema peça por peça.": "Ibex Linux is a distribution based on Alpine Linux. Alpine is known for running on servers and routers: light, stable and straight to the point. Ibex brings that base to the desktop, with an installer that leaves everything working — no assembling the system piece by piece.",
+      "O Ibex Linux é uma distribuição baseada no Alpine Linux. O Alpine é conhecido por rodar em servidores e roteadores: leve, estável e direto ao ponto. O Ibex traz essa base para o desktop, com um instalador que já deixa tudo funcionando — sem montar o sistema peça por peça.": "Ibex Linux is a distribution based on Alpine Linux. Alpine is known for running on servers and routers: light, stable and straight to the point. Ibex brings that base to the desktop, with an installer that leaves everything working — no assembling the system piece by piece.",
       "Instalação": "Installation",
       "A ISO e o instalador estão em desenvolvimento. A ideia é simples: você instala e o desktop já vem pronto — KDE Plasma, áudio com PipeWire, rede com NetworkManager e Bluetooth funcionando de fábrica. Quando a primeira versão for publicada, o passo a passo completo aparece aqui.": "The ISO and installer are in development. The idea is simple: you install it and the desktop comes ready — KDE Plasma, PipeWire audio, NetworkManager networking and Bluetooth working out of the box. When the first release is published, the full step-by-step will appear here.",
       "O ponto fraco do Alpine no desktop sempre foi a falta de aplicativos. A Ibex resolve isso com duas fontes: o Flatpak, com a loja Discover, e o nixpkgs, um dos maiores repositórios do mundo, com mais de 140 mil pacotes. Você não fica preso ao que existe nos repositórios do Alpine.": "Alpine's weak spot on the desktop has always been the lack of applications. Ibex solves it with two sources: Flatpak, with the Discover store, and nixpkgs, one of the largest repositories in the world, with over 140 thousand packages. You are not limited to what exists in the Alpine repositories.",
@@ -139,14 +139,14 @@
       "estuda": "estudia",
       "Conhecer o Ibex": "Conocer Ibex",
       
-      "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. A Ibex traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
+      "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. O Ibex traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
         "Alpine es conocido por funcionar en servidores y routers: ligero, estable, directo al grano. Ibex lleva esa base a tu computadora, con un instalador que deja todo funcionando — escritorio, audio, red, Bluetooth y aplicaciones, sin dolores de cabeza.",
       "Os aplicativos vêm do Flatpak e do nixpkgs, então você não fica preso ao que existe nos repositórios do Alpine.":
         "Las aplicaciones vienen de Flatpak y nixpkgs, así no quedas limitado a lo que existe en los repositorios de Alpine.",
       "Ver os wallpapers": "Ver los fondos de pantalla",
       "Código-fonte": "Código fuente",
       "A distribuição": "La distribución",
-      "A Ibex Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.":
+      "O Ibex Linux é a base leve e estável do Alpine com um instalador que deixa o desktop inteiro funcionando — KDE Plasma, áudio, rede e Bluetooth, sem montar peça por peça.":
         "Ibex Linux es la base ligera y estable de Alpine con un instalador que deja todo el escritorio funcionando — KDE Plasma, audio, red y Bluetooth, sin montar pieza por pieza.",
       "Acompanhar o lançamento →": "Seguir el lanzamiento →",
       "O assistente": "El asistente",
@@ -201,7 +201,7 @@
       "Documentação — Ibex Linux": "Documentación — Ibex Linux",
       "Conheça o projeto: o que é a Ibex, como ela funciona e o que vem por aí. Esta página cresce junto com a distribuição.": "Conoce el proyecto: qué es Ibex, cómo funciona y qué viene después. Esta página crece junto con la distribución.",
       "O que é a Ibex": "Qué es Ibex",
-      "A Ibex Linux é uma distribuição baseada no Alpine Linux. O Alpine é conhecido por rodar em servidores e roteadores: leve, estável e direto ao ponto. A Ibex traz essa base para o desktop, com um instalador que já deixa tudo funcionando — sem montar o sistema peça por peça.": "Ibex Linux es una distribución basada en Alpine Linux. Alpine es conocido por funcionar en servidores y routers: ligero, estable y directo al grano. Ibex lleva esa base al escritorio, con un instalador que deja todo funcionando — sin montar el sistema pieza por pieza.",
+      "O Ibex Linux é uma distribuição baseada no Alpine Linux. O Alpine é conhecido por rodar em servidores e roteadores: leve, estável e direto ao ponto. O Ibex traz essa base para o desktop, com um instalador que já deixa tudo funcionando — sem montar o sistema peça por peça.": "Ibex Linux es una distribución basada en Alpine Linux. Alpine es conocido por funcionar en servidores y routers: ligero, estable y directo al grano. Ibex lleva esa base al escritorio, con un instalador que deja todo funcionando — sin montar el sistema pieza por pieza.",
       "Instalação": "Instalación",
       "A ISO e o instalador estão em desenvolvimento. A ideia é simples: você instala e o desktop já vem pronto — KDE Plasma, áudio com PipeWire, rede com NetworkManager e Bluetooth funcionando de fábrica. Quando a primeira versão for publicada, o passo a passo completo aparece aqui.": "La ISO y el instalador están en desarrollo. La idea es simple: lo instalas y el escritorio ya viene listo — KDE Plasma, audio con PipeWire, red con NetworkManager y Bluetooth funcionando de fábrica. Cuando se publique la primera versión, el paso a paso completo aparecerá aquí.",
       "O ponto fraco do Alpine no desktop sempre foi a falta de aplicativos. A Ibex resolve isso com duas fontes: o Flatpak, com a loja Discover, e o nixpkgs, um dos maiores repositórios do mundo, com mais de 140 mil pacotes. Você não fica preso ao que existe nos repositórios do Alpine.": "El punto débil de Alpine en el escritorio siempre fue la falta de aplicaciones. Ibex lo resuelve con dos fuentes: Flatpak, con la tienda Discover, y nixpkgs, uno de los repositorios más grandes del mundo, con más de 140 mil paquetes. No quedas limitado a lo que existe en los repositorios de Alpine.",
