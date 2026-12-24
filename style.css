@@ -660,3 +660,8 @@ nav { align-items: center; }
 .galeria figure { margin: 0; }
 .galeria img { width: 100%; display: block; border-radius: 14px !important; box-shadow: 0 14px 36px rgba(10,95,83,.25); }
 .galeria figcaption { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 10px; }
+
+/* Celular: faixa fechando a primeira tela */
+@media (max-width: 900px) {
+  .hero { min-height: calc(100svh - 61px - 96px); }
+}
