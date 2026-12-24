@@ -724,3 +724,11 @@ nav { align-items: center; }
   .hero .centro { display: none; }
   .feito-com { margin-top: 44px; }
 }
+
+/* Volta ao hero simples: texto + imagem, faixa depois */
+@media (min-width: 901px) { .hero { grid-template-columns: 1fr 1.1fr; } }
+@media (max-width: 900px) {
+  .hero { display: block; }
+  .hero .centro { display: block; margin-top: 28px; }
+  .desktop-real { width: 100%; }
+}
