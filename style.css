@@ -688,3 +688,7 @@ nav { align-items: center; }
   .hero .feito-com { order: 2; margin-top: 40px; margin-bottom: 30px; }
   .hero .centro { order: 3; margin-top: 0; }
 }
+@media (max-width: 900px) {
+  .hero { padding-top: 16px; padding-bottom: 18px; }
+  .hero .feito-com { margin-top: 34px; }
+}
