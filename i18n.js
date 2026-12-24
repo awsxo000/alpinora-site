@@ -2,6 +2,9 @@
 (function () {
   var traducoes = {
     en: {
+      "Veja o Ibex": "See Ibex",
+      "Desktop pronto, com Nix e Home Manager funcionando": "Ready desktop, with Nix and Home Manager working",
+      "Tela de login": "Login screen",
       "Já vem pronto com": "Ready out of the box with",
       "Perguntas frequentes": "Frequently asked questions",
       "O Ibex é baseado em quê?": "What is Ibex based on?",
@@ -106,6 +109,9 @@
       "Três ângulos ascendentes em verde sobre fundo claro": "Three ascending green angles on a light background",
     },
     es: {
+      "Veja o Ibex": "Mira Ibex",
+      "Desktop pronto, com Nix e Home Manager funcionando": "Escritorio listo, con Nix y Home Manager funcionando",
+      "Tela de login": "Pantalla de inicio de sesión",
       "Já vem pronto com": "Listo de fábrica con",
       "Perguntas frequentes": "Preguntas frecuentes",
       "O Ibex é baseado em quê?": "¿En qué se basa Ibex?",
