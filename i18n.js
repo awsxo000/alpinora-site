@@ -2,6 +2,7 @@
 (function () {
   var traducoes = {
     en: {
+      "Uma única ISO de rede: na instalação, você escolhe a edição — o desktop que combina com você.": "One single net ISO: during installation, you choose your edition — the desktop that fits you.",
       "Três edições, um Ibex": "Three editions, one Ibex",
       "O mesmo Ibex, com o desktop que combina com você.": "The same Ibex, with the desktop that fits you.",
       "Completo e personalizável. Pra quem quer ajustar cada detalhe do desktop, com a loja Discover e tudo pronto pra usar.": "Complete and customizable. For those who want to tune every detail of the desktop, with the Discover store and everything ready to use.",
@@ -115,6 +116,7 @@
       "Três ângulos ascendentes em verde sobre fundo claro": "Three ascending green angles on a light background",
     },
     es: {
+      "Uma única ISO de rede: na instalação, você escolhe a edição — o desktop que combina com você.": "Una sola ISO de red: en la instalación, eliges tu edición — el escritorio que va contigo.",
       "Três edições, um Ibex": "Tres ediciones, un Ibex",
       "O mesmo Ibex, com o desktop que combina com você.": "El mismo Ibex, con el escritorio que va contigo.",
       "Completo e personalizável. Pra quem quer ajustar cada detalhe do desktop, com a loja Discover e tudo pronto pra usar.": "Completo y personalizable. Para quien quiere ajustar cada detalle del escritorio, con la tienda Discover y todo listo para usar.",
