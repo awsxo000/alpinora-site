@@ -27,7 +27,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: "Space Grotesk", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
   line-height: 1.6;
 }
 a { color: var(--brand-strong); }
@@ -62,7 +62,7 @@ nav a[aria-current="page"] { border-bottom: 2px solid var(--brand); padding-bott
 .hero p { font-size: 1.08rem; max-width: 42em; margin: 0 0 18px; }
 .status {
   display: inline-block; margin-top: 14px;
-  font-family: "JetBrains Mono", ui-monospace, monospace; font-size: .85rem;
+  font-family: "Space Mono", "JetBrains Mono", ui-monospace, monospace; font-size: .85rem;
   background: var(--brand-soft); color: var(--brand-strong);
   border: 1px solid var(--border); border-radius: 999px; padding: 5px 14px;
 }
@@ -85,7 +85,7 @@ main.page .lead { color: var(--muted); margin: 0 0 32px; }
 .versao { border-top: 1px solid var(--border); padding: 24px 0; }
 .versao h2 { font-size: 1.2rem; margin: 0 0 2px; }
 .versao .data {
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Space Mono", "JetBrains Mono", ui-monospace, monospace;
   font-size: .82rem; color: var(--muted);
 }
 .versao ul { margin: 12px 0 0; padding-left: 1.2em; }
@@ -110,7 +110,7 @@ footer a { color: var(--muted); }
   display: flex; justify-content: space-between; align-items: baseline;
   padding: 10px 2px 0; font-size: .95rem;
 }
-.papel .res { color: var(--muted); font-family: "JetBrains Mono", ui-monospace, monospace; font-size: .8rem; }
+.papel .res { color: var(--muted); font-family: "Space Mono", "JetBrains Mono", ui-monospace, monospace; font-size: .8rem; }
 
 /* Botão de tema */
 .tema {
@@ -228,11 +228,11 @@ footer a { color: var(--muted); }
 .terminal-barra span:nth-child(3) { background: #0f7b6c; }
 .terminal-barra em {
   font-style: normal; margin-left: 8px; color: #9db3aa; font-size: .85rem;
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Space Mono", "JetBrains Mono", ui-monospace, monospace;
 }
 .terminal pre {
   margin: 0; padding: 20px 22px 24px; min-height: 196px;
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: "Space Mono", "JetBrains Mono", ui-monospace, monospace;
   font-size: .95rem; line-height: 1.75; white-space: pre-wrap;
 }
 .terminal .cmd { color: #fff; font-weight: 600; }
@@ -741,3 +741,46 @@ nav { align-items: center; }
 @media (max-width: 720px) { .edicoes-grade { grid-template-columns: 1fr; } }
 .edicao-icone { width: 40px; height: 40px; object-fit: contain; }
 .selo { display: inline-block; margin-top: 12px; font-size: .78rem; font-weight: 600; color: var(--brand); background: var(--brand-soft, #e3f2ee); padding: 4px 12px; border-radius: 999px !important; }
+
+
+/* Acessibilidade e foco visível */
+:where(a, button, select, summary):focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 4px;
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .faixa-trilho, .status .ponto, .hero-texto > *, .hero .tagline, .gira,
+  .produtos article, .tres article, .pacotes, .centro, .cartoes li { animation: none !important; transition: none !important; }
+}
+@media (max-width: 640px) {
+  .menu-painel { position: relative; z-index: 2; }
+  .menu-painel.aberto { display: flex; }
+}
+
+
+/* Identidade Ibex: geometria suave + detalhes técnicos monoespaçados */
+body { letter-spacing: -0.005em; }
+h1, h2, h3 { letter-spacing: -0.035em; }
+.hero h1 { font-weight: 700; letter-spacing: -0.055em; }
+.tagline { font-weight: 600; }
+.status, .idioma, .feito-com > span, .selo, footer, .data {
+  font-family: "Space Mono", "JetBrains Mono", ui-monospace, monospace;
+}
+.status { letter-spacing: -0.02em; }
+.hero::before {
+  content: "";
+  position: absolute;
+  width: min(42vw, 460px); height: min(42vw, 460px);
+  right: -8%; top: 8%; z-index: -1; pointer-events: none; opacity: .16;
+  background-image: radial-gradient(circle, var(--brand) 1px, transparent 1px);
+  background-size: 16px 16px;
+  mask-image: linear-gradient(135deg, #000 0%, transparent 72%);
+}
+:root[data-theme="dark"] .hero::before { opacity: .22; }
+@media (max-width: 720px) {
+  .hero::before { width: 74vw; height: 74vw; right: -22%; top: 12%; opacity: .11; }
+}

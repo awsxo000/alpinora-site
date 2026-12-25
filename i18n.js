@@ -12,6 +12,9 @@
       "Veja o Ibex": "See Ibex",
       "Desktop pronto, com Nix e Home Manager funcionando": "Ready desktop, with Nix and Home Manager working",
       "Tela de login": "Login screen",
+      "Desktop do Ibex Linux com Nix funcionando": "Ibex Linux desktop with Nix working",
+      "Desktop do Ibex Linux com terminal mostrando o Nix": "Ibex Linux desktop with terminal showing Nix",
+      "Tela de login do Ibex Linux": "Ibex Linux login screen",
       "Já vem pronto com": "Ready out of the box with",
       "Perguntas frequentes": "Frequently asked questions",
       "O Ibex é baseado em quê?": "What is Ibex based on?",
@@ -36,7 +39,8 @@
       "Ibex Linux — o Alpine, pronto para o desktop": "Ibex Linux — Alpine, ready for the desktop",
       "Status da ISO: Alpha": "ISO status: Alpha",
       "Para quem": "For those who",
-      "estuda": "studies",
+      "estuda": "study",
+      "Para quem estuda.": "For those who study.",
       "Conhecer o Ibex": "Discover Ibex",
       
       "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. O Ibex traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
@@ -54,6 +58,7 @@
         "ASAP checks the state of your system and guides you through the small things of everyday use, like using Nix and Flatpak. It changes nothing on its own: you are in charge.",
       "Ver o código →": "See the code →",
       "Por que a Ibex": "Why Ibex",
+      "Por que o Ibex": "Why Ibex",
       "Leve": "Light",
       "A base do Alpine, conhecida em servidores e roteadores, consome pouco e responde rápido — agora no seu desktop.":
         "The Alpine base, known on servers and routers, uses little and responds fast — now on your desktop.",
@@ -126,6 +131,9 @@
       "Veja o Ibex": "Mira Ibex",
       "Desktop pronto, com Nix e Home Manager funcionando": "Escritorio listo, con Nix y Home Manager funcionando",
       "Tela de login": "Pantalla de inicio de sesión",
+      "Desktop do Ibex Linux com Nix funcionando": "Escritorio de Ibex Linux con Nix funcionando",
+      "Desktop do Ibex Linux com terminal mostrando o Nix": "Escritorio de Ibex Linux con terminal mostrando Nix",
+      "Tela de login do Ibex Linux": "Pantalla de inicio de sesión de Ibex Linux",
       "Já vem pronto com": "Listo de fábrica con",
       "Perguntas frequentes": "Preguntas frecuentes",
       "O Ibex é baseado em quê?": "¿En qué se basa Ibex?",
@@ -151,6 +159,7 @@
       "Status da ISO: Alpha": "Estado de la ISO: Alpha",
       "Para quem": "Para quien",
       "estuda": "estudia",
+      "Para quem estuda.": "Para quien estudia.",
       "Conhecer o Ibex": "Conocer Ibex",
       
       "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. O Ibex traz essa base para o seu computador, com um instalador que já deixa tudo funcionando — desktop, áudio, rede, Bluetooth e aplicativos, sem dor de cabeça.":
@@ -168,6 +177,7 @@
         "ASAP verifica el estado de tu sistema y te orienta en las pequeñas cosas del día a día, como usar Nix y Flatpak. No cambia nada por sí solo: tú mandas.",
       "Ver o código →": "Ver el código →",
       "Por que a Ibex": "Por qué Ibex",
+      "Por que o Ibex": "Por qué Ibex",
       "Leve": "Ligera",
       "A base do Alpine, conhecida em servidores e roteadores, consome pouco e responde rápido — agora no seu desktop.":
         "La base de Alpine, conocida en servidores y routers, consume poco y responde rápido — ahora en tu escritorio.",
@@ -258,7 +268,11 @@
     var titulo = originais.get(document);
     document.title = mapa[titulo] || titulo;
     var seletor = document.querySelector(".idioma");
-    if (seletor) seletor.value = idioma;
+    if (seletor) {
+      seletor.value = idioma;
+      seletor.setAttribute("aria-label", idioma === "en" ? "Language" : idioma === "es" ? "Idioma" : "Idioma");
+    }
+    document.documentElement.lang = idioma === "pt" ? "pt-BR" : idioma;
     localStorage.setItem("idioma", idioma);
   }
 
@@ -276,15 +290,34 @@
     if (nav && wrap) {
       var btn = document.createElement("button");
       btn.className = "menu-btn";
+      btn.id = "menu-toggle";
+      btn.setAttribute("type", "button");
       btn.setAttribute("aria-label", "Menu");
+      btn.setAttribute("aria-expanded", "false");
+      btn.setAttribute("aria-controls", "mobile-menu");
       btn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
       var painel = document.createElement("div");
       painel.className = "menu-painel";
+      painel.id = "mobile-menu";
       nav.querySelectorAll("a").forEach(function (a) { painel.appendChild(a.cloneNode(true)); });
       wrap.appendChild(btn);
       document.querySelector("header").appendChild(painel);
       btn.addEventListener("click", function () {
-        painel.classList.toggle("aberto");
+        var aberto = painel.classList.toggle("aberto");
+        btn.setAttribute("aria-expanded", String(aberto));
+      });
+      painel.addEventListener("click", function (event) {
+        if (event.target.closest("a")) {
+          painel.classList.remove("aberto");
+          btn.setAttribute("aria-expanded", "false");
+        }
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && painel.classList.contains("aberto")) {
+          painel.classList.remove("aberto");
+          btn.setAttribute("aria-expanded", "false");
+          btn.focus();
+        }
       });
     }
   });
