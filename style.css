@@ -823,3 +823,14 @@ h1, h2, h3 { letter-spacing: -0.035em; }
   font-size: clamp(1.05rem, 4.3vw, 1.8rem);
   letter-spacing: .01em;
 }
+
+/* Entrada elástica da última palavra: movimento sem alterar o layout */
+.hero .tagline .gira.entra {
+  animation: palavra-mola .5s cubic-bezier(.22, 1.35, .45, 1) both;
+}
+@keyframes palavra-mola {
+  0% { transform: translateY(-.55em) scaleY(.84); }
+  58% { transform: translateY(.08em) scaleY(1.04); }
+  78% { transform: translateY(-.03em) scaleY(.98); }
+  100% { transform: translateY(0) scaleY(1); }
+}

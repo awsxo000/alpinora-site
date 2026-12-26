@@ -217,6 +217,9 @@
   setInterval(function () {
     i = (i + 1) % palavras.length;
     el.textContent = palavras[i];
+    el.classList.remove("entra");
+    void el.offsetWidth;
+    el.classList.add("entra");
   }, 2600);
 })();
 </script>
