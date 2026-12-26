@@ -42,10 +42,10 @@
       "Para quem estuda.": "For those who study.",
       "Conhecer o Ibex": "Discover Ibex",
       
-      "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. O Ibex traz essa base para o seu computador, com um instalador em desenvolvimento para deixar o desktop funcionando — áudio, rede e Bluetooth, sem montar peça por peça.":
-        "Alpine is known for running on servers and routers: light, stable, straight to the point. Ibex brings that base to your computer, with an installer in development to get the desktop working — audio, network and Bluetooth, without assembling it piece by piece.",
-      "O Ibex não inclui Flatpak e Nix como componentes padrão. Durante a instalação, o instalador pode oferecer essas integrações opcionais de terceiros quando houver compatibilidade; você decide se quer habilitá-las.":
-        "Ibex does not include Flatpak and Nix as standard components. During installation, the installer may offer these optional third-party integrations when compatible; you decide whether to enable them.",
+      "O Ibex acompanha sempre a versão estável mais recente do Alpine Linux. Essa base leve e estável chega ao desktop com um instalador em desenvolvimento para configurar áudio, rede e Bluetooth, sem montar peça por peça.":
+        "Ibex always follows the latest stable version of Alpine Linux. This lightweight, stable base reaches the desktop with an installer in development to configure audio, network and Bluetooth without assembling everything piece by piece.",
+      "O Ibex não inclui Flatpak e Nix como componentes padrão. Durante a instalação, ofereceremos essas integrações opcionais de terceiros com compatibilidade validada para a versão estável do Ibex; você decide se quer habilitá-las.":
+        "Ibex does not include Flatpak and Nix as standard components. During installation, we will offer these optional third-party integrations with compatibility validated for the stable Ibex release; you decide whether to enable them.",
       "Ver os wallpapers": "See the wallpapers",
       "Código-fonte": "Source code",
       "A distribuição": "The distribution",
@@ -65,11 +65,11 @@
       "Um sistema enxuto, com menos peças para quebrar. O que funciona hoje continua funcionando amanhã.":
         "A lean system, with fewer parts to break. What works today keeps working tomorrow.",
       "Mais opções": "More options",
-      "Durante a instalação, o instalador pode oferecer Flatpak e Nix como integrações opcionais de terceiros, quando houver compatibilidade e suporte para a versão.":
-        "During installation, the installer may offer Flatpak and Nix as optional third-party integrations when the release supports them.",
+      "Durante a instalação, ofereceremos Flatpak e Nix como integrações opcionais de terceiros, com compatibilidade validada para a versão estável do Ibex.":
+        "During installation, we will offer Flatpak and Nix as optional third-party integrations, with compatibility validated for the stable Ibex release.",
       "Integrações opcionais": "Optional integrations",
-      "Durante a instalação, o instalador pode oferecer Flatpak e Nix como integrações opcionais de terceiros; você decide se quer habilitá-las.":
-        "During installation, the installer may offer Flatpak and Nix as optional third-party integrations; you decide whether to enable them.",
+      "Durante a instalação, ofereceremos Flatpak e Nix como integrações opcionais de terceiros com compatibilidade validada; você decide se quer habilitá-las.":
+        "During installation, we will offer Flatpak and Nix as optional third-party integrations with validated compatibility; you decide whether to enable them.",
       "ibex — terminal": "ibex — terminal",
       "O que já vem pronto": "What comes ready",
       "Desktop KDE Plasma": "KDE Plasma desktop",
@@ -83,7 +83,7 @@
       "Aplicativos": "Applications",
       "Flatpak com a Discover, e Nix para o nixpkgs": "Flatpak with Discover, and Nix for nixpkgs",
       "Verifica o sistema e te orienta no dia a dia": "Checks your system and guides your everyday use",
-      "Ibex Linux — baseado no Alpine Linux.": "Ibex Linux — based on Alpine Linux.",
+      "Ibex Linux — acompanhando a base estável mais recente do Alpine Linux.": "Ibex Linux — following the latest stable Alpine Linux base.",
       "Novidades do desenvolvimento da Ibex.": "News from Ibex's development.",
       "Nenhuma notícia ainda.": "No news yet.",
       "A ISO e as ferramentas estão em desenvolvimento. Quando houver algo para anunciar, aparece aqui.":
@@ -105,7 +105,7 @@
       "Documentação — Ibex Linux": "Documentation — Ibex Linux",
       "Conheça o projeto: o que é a Ibex, como ela funciona e o que vem por aí. Esta página cresce junto com a distribuição.": "Get to know the project: what Ibex is, how it works and what comes next. This page grows along with the distribution.",
       "O que é a Ibex": "What Ibex is",
-      "O Ibex Linux é uma distribuição baseada no Alpine Linux. O Alpine é conhecido por rodar em servidores e roteadores: leve, estável e direto ao ponto. O Ibex traz essa base para o desktop, com um instalador que já deixa tudo funcionando — sem montar o sistema peça por peça.": "Ibex Linux is a distribution based on Alpine Linux. Alpine is known for running on servers and routers: light, stable and straight to the point. Ibex brings that base to the desktop, with an installer that leaves everything working — no assembling the system piece by piece.",
+      "O Ibex Linux acompanha sempre a versão estável mais recente do Alpine Linux. A cada atualização de base, o projeto reconstrói e testa a imagem antes de adotá-la. O objetivo é levar essa base leve e estável para o desktop sem prender o projeto a um número de versão antigo.": "Ibex Linux always follows the latest stable version of Alpine Linux. For every base update, the project rebuilds and tests the image before adopting it. The goal is to bring this lightweight, stable base to the desktop without tying the project to an old version number.",
       "Instalação": "Installation",
       "A ISO e o instalador estão em desenvolvimento. A proposta atual prioriza KDE Plasma e GNOME. Áudio com PipeWire, rede com NetworkManager e Bluetooth fazem parte do trabalho de integração do sistema; quando a primeira versão for publicada, o passo a passo completo aparecerá aqui.": "The ISO and installer are in development. The current plan prioritizes KDE Plasma and GNOME. PipeWire audio, NetworkManager networking and Bluetooth are part of the system integration work; when the first release is published, the full guide will appear here.",
       "O assistente ASAP": "The ASAP assistant",
@@ -123,9 +123,9 @@
       "Flatpak e Nix podem ser habilitados como integrações opcionais de terceiros, quando houver compatibilidade e suporte para a versão.": "Flatpak and Nix can be enabled as optional third-party integrations when the release supports them.",
       "referência ao ecossistema nixpkgs; a disponibilidade depende da integração e do suporte da versão.": "a reference to the nixpkgs ecosystem; availability depends on integration and release support.",
       "como usar integrações opcionais de terceiros, quando disponíveis. Ele não muda nada sozinho.": "how to use optional third-party integrations when available. It changes nothing on its own.",
-      "Flatpak e Nix não são componentes padrão do Ibex. Durante a instalação, eles podem ser oferecidos como integrações opcionais de terceiros quando houver compatibilidade; você decide se quer habilitá-los.": "Flatpak and Nix are not standard Ibex components. During installation, they may be offered as optional third-party integrations when compatible; you decide whether to enable them.",
+      "Flatpak e Nix não são componentes padrão do Ibex. Durante a instalação, serão oferecidos como integrações opcionais de terceiros com compatibilidade validada para a versão estável do Ibex; você decide se quer habilitá-los.": "Flatpak and Nix are not standard Ibex components. During installation, they will be offered as optional third-party integrations with compatibility validated for the stable Ibex release; you decide whether to enable them.",
       "A proposta atual prioriza KDE Plasma e GNOME. Áudio com PipeWire, rede com NetworkManager e Bluetooth fazem parte do trabalho de integração do sistema; quando a primeira versão for publicada, o passo a passo completo aparecerá aqui.": "The current plan prioritizes KDE Plasma and GNOME. PipeWire audio, NetworkManager networking and Bluetooth are part of the system integration work; when the first release is published, the full guide will appear here.",
-      "Flatpak e Nix não são componentes padrão do Ibex. Durante a instalação, o instalador poderá oferecer essas integrações opcionais de terceiros quando houver compatibilidade, e você decide se quer habilitá-las. A disponibilidade de aplicativos depende dessa integração e da rede.": "Flatpak and Nix are not standard Ibex components. During installation, the installer may offer these optional third-party integrations when compatible, and you decide whether to enable them. App availability depends on that integration and the network.",
+      "Flatpak e Nix não são componentes padrão do Ibex. Durante a instalação, o instalador poderá oferecer essas integrações opcionais de terceiros quando houver compatibilidade, e você decide se quer habilitá-las. A disponibilidade de aplicativos depende dessa integração e da rede.": "Flatpak and Nix are not standard Ibex components. During installation, we will offer these optional third-party integrations with compatibility validated for the stable Ibex release, and you decide whether to enable them. App availability depends on that integration and the network.",
       "como usar integrações opcionais de terceiros, quando disponíveis. Ele não muda nada sozinho: quem manda é você.": "how to use optional third-party integrations when available. It changes nothing on its own: you are in charge.",
     },
     es: {
@@ -195,7 +195,7 @@
       "Flatpak e Nix podem ser habilitados como integrações opcionais de terceiros, quando houver compatibilidade e suporte para a versão.":
         "Flatpak y Nix pueden habilitarse como integraciones opcionales de terceros cuando la versión las admita.",
       "Integrações opcionais": "Integraciones opcionales",
-      "Durante a instalação, o instalador pode oferecer Flatpak e Nix como integrações opcionais de terceiros; você decide se quer habilitá-las.": "Durante la instalación, el instalador puede ofrecer Flatpak y Nix como integraciones opcionales de terceros; tú decides si habilitarlas.",
+      "Durante a instalação, ofereceremos Flatpak e Nix como integrações opcionais de terceiros com compatibilidade validada; você decide se quer habilitá-las.": "Durante la instalación, ofreceremos Flatpak y Nix como integraciones opcionales de terceros con compatibilidad validada; tú decides si habilitarlas.",
       "ibex — terminal": "ibex — terminal",
       "O que já vem pronto": "Lo que ya viene listo",
       "Desktop KDE Plasma": "Escritorio KDE Plasma",
@@ -209,7 +209,7 @@
       "Aplicativos": "Aplicaciones",
       "Flatpak com a Discover, e Nix para o nixpkgs": "Flatpak con Discover, y Nix para nixpkgs",
       "Verifica o sistema e te orienta no dia a dia": "Verifica tu sistema y te orienta en el día a día",
-      "Ibex Linux — baseado no Alpine Linux.": "Ibex Linux — basado en Alpine Linux.",
+      "Ibex Linux — acompanhando a base estável mais recente do Alpine Linux.": "Ibex Linux — siguiendo la base estable más reciente de Alpine Linux.",
       "Novidades do desenvolvimento da Ibex.": "Novedades del desarrollo de Ibex.",
       "Nenhuma notícia ainda.": "Aún no hay noticias.",
       "A ISO e as ferramentas estão em desenvolvimento. Quando houver algo para anunciar, aparece aqui.":
@@ -231,7 +231,7 @@
       "Documentação — Ibex Linux": "Documentación — Ibex Linux",
       "Conheça o projeto: o que é a Ibex, como ela funciona e o que vem por aí. Esta página cresce junto com a distribuição.": "Conoce el proyecto: qué es Ibex, cómo funciona y qué viene después. Esta página crece junto con la distribución.",
       "O que é a Ibex": "Qué es Ibex",
-      "O Ibex Linux é uma distribuição baseada no Alpine Linux. O Alpine é conhecido por rodar em servidores e roteadores: leve, estável e direto ao ponto. O Ibex traz essa base para o desktop, com um instalador que já deixa tudo funcionando — sem montar o sistema peça por peça.": "Ibex Linux es una distribución basada en Alpine Linux. Alpine es conocido por funcionar en servidores y routers: ligero, estable y directo al grano. Ibex lleva esa base al escritorio, con un instalador que deja todo funcionando — sin montar el sistema pieza por pieza.",
+      "O Ibex Linux acompanha sempre a versão estável mais recente do Alpine Linux. A cada atualização de base, o projeto reconstrói e testa a imagem antes de adotá-la. O objetivo é levar essa base leve e estável para o desktop sem prender o projeto a um número de versão antigo.": "Ibex Linux siempre sigue la versión estable más reciente de Alpine Linux. Con cada actualización de la base, el proyecto reconstruye y prueba la imagen antes de adoptarla. El objetivo es llevar esta base ligera y estable al escritorio sin atar el proyecto a un número de versión antiguo.",
       "Instalação": "Instalación",
       "A ISO e o instalador estão em desenvolvimento. A proposta atual prioriza KDE Plasma e GNOME. Áudio com PipeWire, rede com NetworkManager e Bluetooth fazem parte do trabalho de integração do sistema; quando a primeira versão for publicada, o passo a passo completo aparecerá aqui.": "La ISO y el instalador están en desarrollo. La propuesta actual prioriza KDE Plasma y GNOME. El audio con PipeWire, la red con NetworkManager y Bluetooth forman parte del trabajo de integración; cuando se publique la primera versión, aparecerá la guía completa.",
       "O assistente ASAP": "El asistente ASAP",
@@ -244,12 +244,12 @@
       "Curvas de nível topográficas formando um pico, linhas verdes sobre fundo escuro": "Curvas de nivel topográficas formando un pico, líneas verdes sobre fondo oscuro",
       "Três ângulos ascendentes em verde sobre fundo claro": "Tres ángulos ascendentes em verde sobre fundo claro",
       "Uma única ISO de rede: na instalação, você escolhe entre KDE Plasma e GNOME — o desktop que combina com você.": "Una sola ISO de red: en la instalación, eliges entre KDE Plasma y GNOME — el escritorio que va contigo.",
-      "O Ibex não inclui Flatpak e Nix como componentes padrão. Durante a instalação, o instalador pode oferecer essas integrações opcionais de terceiros quando houver compatibilidade; você decide se quer habilitá-las.": "Ibex no incluye Flatpak y Nix como componentes estándar. Durante la instalación, el instalador puede ofrecer estas integraciones opcionales de terceros cuando sean compatibles; tú decides si habilitarlas.",
+      "O Ibex não inclui Flatpak e Nix como componentes padrão. Durante a instalação, ofereceremos essas integrações opcionais de terceiros com compatibilidade validada para a versão estável do Ibex; você decide se quer habilitá-las.": "Ibex no incluye Flatpak y Nix como componentes estándar. Durante la instalación, ofreceremos estas integraciones opcionales de terceros con compatibilidad validada para la versión estable de Ibex; tú decides si habilitarlas.",
       "Mais opções": "Más opciones",
-      "Durante a instalação, o instalador pode oferecer Flatpak e Nix como integrações opcionais de terceiros, quando houver compatibilidade e suporte para a versão.": "Durante la instalación, el instalador puede ofrecer Flatpak y Nix como integraciones opcionales de terceros cuando la versión las admita.",
+      "Durante a instalação, ofereceremos Flatpak e Nix como integrações opcionais de terceiros, com compatibilidade validada para a versão estável do Ibex.": "Durante la instalación, ofreceremos Flatpak y Nix como integraciones opcionales de terceros, con compatibilidad validada para la versión estable de Ibex.",
       "referência ao ecossistema nixpkgs; a disponibilidade depende da integração e do suporte da versão.": "referencia al ecosistema nixpkgs; la disponibilidad depende de la integración y del soporte de la versión.",
       "como usar integrações opcionais de terceiros, quando disponíveis. Ele não muda nada sozinho.": "cómo usar integraciones opcionales de terceros cuando estén disponibles. No cambia nada por sí solo.",
-      "Flatpak e Nix não são componentes padrão do Ibex. Durante a instalação, eles podem ser oferecidos como integrações opcionais de terceiros quando houver compatibilidade; você decide se quer habilitá-los.": "Flatpak y Nix no son componentes estándar de Ibex. Durante la instalación, pueden ofrecerse como integraciones opcionales de terceros cuando sean compatibles; tú decides si habilitarlas.",
+      "Flatpak e Nix não são componentes padrão do Ibex. Durante a instalação, eles podem ser oferecidos como integrações opcionais de terceiros quando houver compatibilidade; você decide se quer habilitá-los.": "Flatpak y Nix no son componentes estándar de Ibex. Durante la instalación, se ofrecerán como integraciones opcionales de terceros con compatibilidad validada para la versión estable de Ibex; tú decides si habilitarlas.",
       "A proposta atual prioriza KDE Plasma e GNOME. Áudio com PipeWire, rede com NetworkManager e Bluetooth fazem parte do trabalho de integração do sistema; quando a primeira versão for publicada, o passo a passo completo aparecerá aqui.": "La propuesta actual prioriza KDE Plasma y GNOME. El audio con PipeWire, la red con NetworkManager y Bluetooth forman parte del trabajo de integración; cuando se publique la primera versión, aparecerá la guía completa.",
       "Flatpak e Nix não são componentes padrão do Ibex. Eles são integrações opcionais de terceiros, habilitadas somente quando houver compatibilidade e suporte para a versão. A disponibilidade de aplicativos depende dessa integração e da rede.": "Flatpak y Nix no son componentes estándar de Ibex. Son integraciones opcionales de terceros, habilitadas solo cuando la versión las admite. La disponibilidad de aplicaciones depende de esa integración y de la red.",
       "como usar integrações opcionais de terceiros, quando disponíveis. Ele não muda nada sozinho: quem manda é você.": "cómo usar integraciones opcionales de terceros cuando estén disponibles. No cambia nada por sí solo: tú mandas.",
