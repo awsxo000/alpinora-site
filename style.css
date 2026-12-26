@@ -381,7 +381,7 @@ footer img { border-radius: 7px; }
   border-radius: 2px; background: #a3d635; opacity: .85;
 }
 .gira.troca { opacity: 0; transform: translateY(10px) scale(.96); filter: blur(3px); }
-.gira { transition: width .35s ease, opacity .32s ease, transform .32s ease, filter .32s ease; }
+.gira { transition: opacity .32s ease, transform .32s ease, filter .32s ease; }
 @media (max-width: 720px) {
   .hero .tagline { font-size: min(1.85rem, 7.6vw); }
 }
