@@ -44,8 +44,8 @@
       
       "O Alpine é conhecido por rodar em servidores e roteadores: leve, estável, direto ao ponto. O Ibex traz essa base para o seu computador, com um instalador em desenvolvimento para deixar o desktop funcionando — áudio, rede e Bluetooth, sem montar peça por peça.":
         "Alpine is known for running on servers and routers: light, stable, straight to the point. Ibex brings that base to your computer, with an installer in development to get the desktop working — audio, network and Bluetooth, without assembling it piece by piece.",
-      "O Ibex não inclui Flatpak e Nix como componentes padrão. Quando compatíveis com a versão, eles podem ser habilitados como integrações opcionais de terceiros.":
-        "Ibex does not include Flatpak and Nix as standard components. When compatible with the release, they can be enabled as optional third-party integrations.",
+      "O Ibex não inclui Flatpak e Nix como componentes padrão. Durante a instalação, o instalador pode oferecer essas integrações opcionais de terceiros quando houver compatibilidade; você decide se quer habilitá-las.":
+        "Ibex does not include Flatpak and Nix as standard components. During installation, the installer may offer these optional third-party integrations when compatible; you decide whether to enable them.",
       "Ver os wallpapers": "See the wallpapers",
       "Código-fonte": "Source code",
       "A distribuição": "The distribution",
@@ -65,11 +65,11 @@
       "Um sistema enxuto, com menos peças para quebrar. O que funciona hoje continua funcionando amanhã.":
         "A lean system, with fewer parts to break. What works today keeps working tomorrow.",
       "Mais opções": "More options",
-      "Flatpak e Nix podem ser habilitados como integrações opcionais de terceiros, quando houver compatibilidade e suporte para a versão.":
-        "Flatpak and Nix can be enabled as optional third-party integrations when the release supports them.",
+      "Durante a instalação, o instalador pode oferecer Flatpak e Nix como integrações opcionais de terceiros, quando houver compatibilidade e suporte para a versão.":
+        "During installation, the installer may offer Flatpak and Nix as optional third-party integrations when the release supports them.",
       "Integrações opcionais": "Optional integrations",
-      "Flatpak e Nix podem ser configurados separadamente, como integrações de terceiros, quando houver compatibilidade.":
-        "Flatpak and Nix can be configured separately as third-party integrations when compatible.",
+      "Durante a instalação, o instalador pode oferecer Flatpak e Nix como integrações opcionais de terceiros; você decide se quer habilitá-las.":
+        "During installation, the installer may offer Flatpak and Nix as optional third-party integrations; you decide whether to enable them.",
       "ibex — terminal": "ibex — terminal",
       "O que já vem pronto": "What comes ready",
       "Desktop KDE Plasma": "KDE Plasma desktop",
@@ -123,9 +123,9 @@
       "Flatpak e Nix podem ser habilitados como integrações opcionais de terceiros, quando houver compatibilidade e suporte para a versão.": "Flatpak and Nix can be enabled as optional third-party integrations when the release supports them.",
       "referência ao ecossistema nixpkgs; a disponibilidade depende da integração e do suporte da versão.": "a reference to the nixpkgs ecosystem; availability depends on integration and release support.",
       "como usar integrações opcionais de terceiros, quando disponíveis. Ele não muda nada sozinho.": "how to use optional third-party integrations when available. It changes nothing on its own.",
-      "Flatpak e Nix não são componentes padrão do Ibex. Quando disponíveis, entram como integrações opcionais de terceiros e dependem da compatibilidade da versão.": "Flatpak and Nix are not standard Ibex components. When available, they are optional third-party integrations and depend on release compatibility.",
+      "Flatpak e Nix não são componentes padrão do Ibex. Durante a instalação, eles podem ser oferecidos como integrações opcionais de terceiros quando houver compatibilidade; você decide se quer habilitá-los.": "Flatpak and Nix are not standard Ibex components. During installation, they may be offered as optional third-party integrations when compatible; you decide whether to enable them.",
       "A proposta atual prioriza KDE Plasma e GNOME. Áudio com PipeWire, rede com NetworkManager e Bluetooth fazem parte do trabalho de integração do sistema; quando a primeira versão for publicada, o passo a passo completo aparecerá aqui.": "The current plan prioritizes KDE Plasma and GNOME. PipeWire audio, NetworkManager networking and Bluetooth are part of the system integration work; when the first release is published, the full guide will appear here.",
-      "Flatpak e Nix não são componentes padrão do Ibex. Eles são integrações opcionais de terceiros, habilitadas somente quando houver compatibilidade e suporte para a versão. A disponibilidade de aplicativos depende dessa integração e da rede.": "Flatpak and Nix are not standard Ibex components. They are optional third-party integrations enabled only when the release supports them. App availability depends on that integration and the network.",
+      "Flatpak e Nix não são componentes padrão do Ibex. Durante a instalação, o instalador poderá oferecer essas integrações opcionais de terceiros quando houver compatibilidade, e você decide se quer habilitá-las. A disponibilidade de aplicativos depende dessa integração e da rede.": "Flatpak and Nix are not standard Ibex components. During installation, the installer may offer these optional third-party integrations when compatible, and you decide whether to enable them. App availability depends on that integration and the network.",
       "como usar integrações opcionais de terceiros, quando disponíveis. Ele não muda nada sozinho: quem manda é você.": "how to use optional third-party integrations when available. It changes nothing on its own: you are in charge.",
     },
     es: {
@@ -195,8 +195,7 @@
       "Flatpak e Nix podem ser habilitados como integrações opcionais de terceiros, quando houver compatibilidade e suporte para a versão.":
         "Flatpak y Nix pueden habilitarse como integraciones opcionales de terceros cuando la versión las admita.",
       "Integrações opcionais": "Integraciones opcionales",
-      "Flatpak e Nix podem ser configurados separadamente, como integrações de terceiros, quando houver compatibilidade.":
-        "Flatpak y Nix pueden configurarse por separado como integraciones de terceros cuando sean compatibles.",
+      "Durante a instalação, o instalador pode oferecer Flatpak e Nix como integrações opcionais de terceiros; você decide se quer habilitá-las.": "Durante la instalación, el instalador puede ofrecer Flatpak y Nix como integraciones opcionales de terceros; tú decides si habilitarlas.",
       "ibex — terminal": "ibex — terminal",
       "O que já vem pronto": "Lo que ya viene listo",
       "Desktop KDE Plasma": "Escritorio KDE Plasma",
@@ -245,12 +244,12 @@
       "Curvas de nível topográficas formando um pico, linhas verdes sobre fundo escuro": "Curvas de nivel topográficas formando un pico, líneas verdes sobre fondo oscuro",
       "Três ângulos ascendentes em verde sobre fundo claro": "Tres ángulos ascendentes em verde sobre fundo claro",
       "Uma única ISO de rede: na instalação, você escolhe entre KDE Plasma e GNOME — o desktop que combina com você.": "Una sola ISO de red: en la instalación, eliges entre KDE Plasma y GNOME — el escritorio que va contigo.",
-      "O Ibex não inclui Flatpak e Nix como componentes padrão. Quando compatíveis com a versão, eles podem ser habilitados como integrações opcionais de terceiros.": "Ibex no incluye Flatpak y Nix como componentes estándar. Cuando son compatibles con la versión, pueden habilitarse como integraciones opcionales de terceros.",
+      "O Ibex não inclui Flatpak e Nix como componentes padrão. Durante a instalação, o instalador pode oferecer essas integrações opcionais de terceiros quando houver compatibilidade; você decide se quer habilitá-las.": "Ibex no incluye Flatpak y Nix como componentes estándar. Durante la instalación, el instalador puede ofrecer estas integraciones opcionales de terceros cuando sean compatibles; tú decides si habilitarlas.",
       "Mais opções": "Más opciones",
-      "Flatpak e Nix podem ser habilitados como integrações opcionais de terceiros, quando houver compatibilidade e suporte para a versão.": "Flatpak y Nix pueden habilitarse como integraciones opcionales de terceros cuando la versión las admita.",
+      "Durante a instalação, o instalador pode oferecer Flatpak e Nix como integrações opcionais de terceiros, quando houver compatibilidade e suporte para a versão.": "Durante la instalación, el instalador puede ofrecer Flatpak y Nix como integraciones opcionales de terceros cuando la versión las admita.",
       "referência ao ecossistema nixpkgs; a disponibilidade depende da integração e do suporte da versão.": "referencia al ecosistema nixpkgs; la disponibilidad depende de la integración y del soporte de la versión.",
       "como usar integrações opcionais de terceiros, quando disponíveis. Ele não muda nada sozinho.": "cómo usar integraciones opcionales de terceros cuando estén disponibles. No cambia nada por sí solo.",
-      "Flatpak e Nix não são componentes padrão do Ibex. Quando disponíveis, entram como integrações opcionais de terceiros e dependem da compatibilidade da versão.": "Flatpak y Nix no son componentes estándar de Ibex. Cuando están disponibles, son integraciones opcionales de terceros y dependen de la compatibilidad de la versión.",
+      "Flatpak e Nix não são componentes padrão do Ibex. Durante a instalação, eles podem ser oferecidos como integrações opcionais de terceiros quando houver compatibilidade; você decide se quer habilitá-los.": "Flatpak y Nix no son componentes estándar de Ibex. Durante la instalación, pueden ofrecerse como integraciones opcionales de terceros cuando sean compatibles; tú decides si habilitarlas.",
       "A proposta atual prioriza KDE Plasma e GNOME. Áudio com PipeWire, rede com NetworkManager e Bluetooth fazem parte do trabalho de integração do sistema; quando a primeira versão for publicada, o passo a passo completo aparecerá aqui.": "La propuesta actual prioriza KDE Plasma y GNOME. El audio con PipeWire, la red con NetworkManager y Bluetooth forman parte del trabajo de integración; cuando se publique la primera versión, aparecerá la guía completa.",
       "Flatpak e Nix não são componentes padrão do Ibex. Eles são integrações opcionais de terceiros, habilitadas somente quando houver compatibilidade e suporte para a versão. A disponibilidade de aplicativos depende dessa integração e da rede.": "Flatpak y Nix no son componentes estándar de Ibex. Son integraciones opcionales de terceros, habilitadas solo cuando la versión las admite. La disponibilidad de aplicaciones depende de esa integración y de la red.",
       "como usar integrações opcionais de terceiros, quando disponíveis. Ele não muda nada sozinho: quem manda é você.": "cómo usar integraciones opcionales de terceros cuando estén disponibles. No cambia nada por sí solo: tú mandas.",
