@@ -805,3 +805,13 @@ h1, h2, h3 { letter-spacing: -0.035em; }
   .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
   .hero-texto, .hero .centro { min-width: 0; }
 }
+
+/* A troca não deve recortar nem borrar as letras */
+.hero .tagline .gira {
+  overflow: visible;
+  transition: opacity .22s ease;
+}
+.hero .tagline .gira.troca {
+  transform: none;
+  filter: none;
+}
