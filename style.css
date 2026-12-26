@@ -799,3 +799,9 @@ h1, h2, h3 { letter-spacing: -0.035em; }
   white-space: nowrap;
   font-size: clamp(1.15rem, 6vw, 2.1rem);
 }
+
+/* O slogan não pode alterar a proporção entre texto e imagem */
+@media (min-width: 901px) {
+  .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+  .hero-texto, .hero .centro { min-width: 0; }
+}
