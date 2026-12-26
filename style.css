@@ -816,3 +816,10 @@ h1, h2, h3 { letter-spacing: -0.035em; }
   filter: none;
   opacity: 1;
 }
+
+/* Limite assertivo: a frase longa nunca invade a coluna da imagem */
+.hero .tagline {
+  max-width: 100%;
+  font-size: clamp(1.05rem, 4.3vw, 1.8rem);
+  letter-spacing: .01em;
+}
