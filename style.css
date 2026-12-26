@@ -791,3 +791,11 @@ h1, h2, h3 { letter-spacing: -0.035em; }
 @media (max-width: 720px) {
   .hero::before { width: 74vw; height: 74vw; right: -22%; top: 12%; opacity: .11; }
 }
+
+/* Slogan dinâmico: uma linha estável em telas estreitas */
+.hero .tagline {
+  display: block;
+  width: 100%;
+  white-space: nowrap;
+  font-size: clamp(1.15rem, 6vw, 2.1rem);
+}
