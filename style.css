@@ -376,6 +376,7 @@ footer img { border-radius: 7px; }
   text-transform: uppercase;
 }
 .hero .tagline .gira { font-weight: 800; }
+.hero .tagline .gira { text-align: right; }
 .gira::after {
   content: ""; position: absolute; left: 0; right: 0; bottom: 2px; height: 4px;
   border-radius: 2px; background: #a3d635; opacity: .85;
