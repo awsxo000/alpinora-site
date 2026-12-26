@@ -215,12 +215,8 @@
     : ["estuda", "trabalha", "joga", "cria", "começa"];
   var i = 0;
   setInterval(function () {
-    el.classList.add("troca");
-    setTimeout(function () {
-      i = (i + 1) % palavras.length;
-      el.textContent = palavras[i];
-      el.classList.remove("troca");
-    }, 320);
+    i = (i + 1) % palavras.length;
+    el.textContent = palavras[i];
   }, 2600);
 })();
 </script>

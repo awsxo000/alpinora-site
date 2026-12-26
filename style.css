@@ -809,9 +809,10 @@ h1, h2, h3 { letter-spacing: -0.035em; }
 /* A troca não deve recortar nem borrar as letras */
 .hero .tagline .gira {
   overflow: visible;
-  transition: opacity .22s ease;
+  transition: none;
 }
 .hero .tagline .gira.troca {
   transform: none;
   filter: none;
+  opacity: 1;
 }
