@@ -214,17 +214,6 @@
     : idioma === "es" ? ["estudia", "trabaja", "juega", "crea", "empieza"]
     : ["estuda", "trabalha", "joga", "cria", "começa"];
   var i = 0;
-  var ctx = document.createElement("canvas").getContext("2d");
-  function largura(palavra) {
-    var estilo = getComputedStyle(el);
-    ctx.font = estilo.fontWeight + " " + estilo.fontSize + " " + estilo.fontFamily;
-    return Math.ceil(ctx.measureText(estilo.textTransform === "uppercase" ? palavra.toUpperCase() : palavra).width) + 2;
-  }
-  function ajustarLargura() {
-    el.style.width = Math.max.apply(null, palavras.map(largura)) + "px";
-  }
-  ajustarLargura();
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajustarLargura);
   setInterval(function () {
     el.classList.add("troca");
     setTimeout(function () {
